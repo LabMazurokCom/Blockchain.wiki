@@ -4,7 +4,7 @@
 4) Install Heroku console and check all the requirements: https://devcenter.heroku.com/articles/getting-started-with-php#set-up
 5) Clone the repository and add composer.json: <br/>
     git clone https://github.com/path_to_repository <br/>
-    cd repository_name <br/>
+    cd project_folder <br/>
     composer install <br/>
     (follow the instructions of Composer)
 6) Preparing git:<br/>
