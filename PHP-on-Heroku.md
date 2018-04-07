@@ -5,7 +5,7 @@
 5) Clone the repository and add composer.json: <br/>
     git clone https://github.com/path_to_repository <br/>
     cd project_folder <br/>
-    composer install <br/>
+    composer init <br/>
     (follow the instructions of Composer)
 6) Preparing git:<br/>
     git init<br/>
