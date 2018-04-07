@@ -17,26 +17,29 @@
   ![](http://mathurl.com/yboralx6.png) - комиссия за транзакцию (transaction commission, %),
  
   D - цена перевода между биржами;
+
+Пусть цены ![](http://mathurl.com/4hek3br.png) и ![](http://mathurl.com/4r4593c.png) задают диапазон для арбитражных возможностей.
+
 Найти оптимальный (кумулятивный объем) покупки  ![](http://mathurl.com/ybqzq765.png) актива А.
 
-Кроме того, определить  максимальную цену для покупки (![](http://mathurl.com/yd5u5ko2.png)) и минимальную цену для продажи ( ![](http://mathurl.com/y89l86pm.png)) актива А.
+Кроме того, можно определить  максимальную цену для покупки (![](http://mathurl.com/yd5u5ko2.png)) и минимальную цену для продажи ( ![](http://mathurl.com/y89l86pm.png)) актива А. 
 
 ![](http://mathurl.com/ycghe8o8.png)- средневзвешенные цены по сумме ордеров (weighted average price by the amount of orders)
 
-![](http://mathurl.com/yb3gbb78.png)
+![](http://mathurl.com/y8mfxfmh.png)
 
-![](http://mathurl.com/ycme3uqo.png)
+![](http://mathurl.com/ybj9l5yy.png)
  
 
 
 
 ### Ограничения:
 
- ![](http://mathurl.com/yde8agsa.png)
+ ![](http://mathurl.com/yc6rqqp9.png)
 
  ![](http://mathurl.com/yd88n68y.png) -ограничение на объем арбитражной сделки .
 
 ### Целевая функция:
  
-![](http://mathurl.com/ybavfqsa.png)
+![](http://mathurl.com/yaexj4c8.png)
 
