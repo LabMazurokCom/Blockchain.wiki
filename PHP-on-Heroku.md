@@ -9,6 +9,7 @@
     (follow the instructions of Composer)
 6) Preparing git:<br/>
     git init<br/>
+    (if new applications is created) heroku create application_name<br/>
     heroku git:remote -a application_name<br/>
 7) Deploy app to Heroku:<br/>
     git add .<br/>
