@@ -3,18 +3,18 @@
 3) Install Composer: https://getcomposer.org/doc/00-intro.md#locally
 4) Make Composer accessible from terminal: https://getcomposer.org/doc/00-intro.md#globally
 5) Install Heroku console and check all the requirements: https://devcenter.heroku.com/articles/getting-started-with-php#set-up
-6) Clone the repository and add composer.json:
-    git clone https://github.com/path_to_repository
-    cd repository_name
-    composer install
+6) Clone the repository and add composer.json: <br/>
+    git clone https://github.com/path_to_repository <br/>
+    cd repository_name <br/>
+    composer install <br/>
     (follow the instructions of Composer)
-7) Preparing git:
-    git init
-    heroku git:remote -a application_name
-8) Deploy app to Heroku:
-    git add .
-    git commit -m "commit_commentary"
-    git push heroku master
-9) Open app in web-browser:
-    heroku open
+7) Preparing git:<br/>
+    git init<br/>
+    heroku git:remote -a application_name<br/>
+8) Deploy app to Heroku:<br/>
+    git add .<br/>
+    git commit -m "commit_commentary"<br/>
+    git push heroku master<br/>
+9) Open app in web-browser:<br/>
+    heroku open<br/>
 
