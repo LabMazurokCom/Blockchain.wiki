@@ -1,20 +1,19 @@
 1) Install PHP: [https://php-osx.liip.ch/](https://php-osx.liip.ch/)
 2) Download composer: [https://getcomposer.org/download/](https://getcomposer.org/download/)
-3) Install Composer: https://getcomposer.org/doc/00-intro.md#locally
-4) Make Composer accessible from terminal: https://getcomposer.org/doc/00-intro.md#globally
-5) Install Heroku console and check all the requirements: https://devcenter.heroku.com/articles/getting-started-with-php#set-up
-6) Clone the repository and add composer.json: <br/>
+3) Make Composer accessible from terminal: https://getcomposer.org/doc/00-intro.md#globally
+4) Install Heroku console and check all the requirements: https://devcenter.heroku.com/articles/getting-started-with-php#set-up
+5) Clone the repository and add composer.json: <br/>
     git clone https://github.com/path_to_repository <br/>
     cd repository_name <br/>
     composer install <br/>
     (follow the instructions of Composer)
-7) Preparing git:<br/>
+6) Preparing git:<br/>
     git init<br/>
     heroku git:remote -a application_name<br/>
-8) Deploy app to Heroku:<br/>
+7) Deploy app to Heroku:<br/>
     git add .<br/>
     git commit -m "commit_commentary"<br/>
     git push heroku master<br/>
-9) Open app in web-browser:<br/>
+8) Open app in web-browser:<br/>
     heroku open<br/>
 
