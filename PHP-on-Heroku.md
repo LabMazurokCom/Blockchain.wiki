@@ -7,14 +7,18 @@
     cd project_folder <br/>
     composer init <br/>
     (follow the instructions of Composer)
-6) Preparing git:<br/>
+6) Login to Heroku:<br/>
+    heroku login
+    e-mail:
+    password:
+7) Preparing git:<br/>
     git init<br/>
     (if new applications is created) heroku create application_name<br/>
     heroku git:remote -a application_name<br/>
-7) Deploy app to Heroku:<br/>
+8) Deploy app to Heroku:<br/>
     git add .<br/>
     git commit -m "commit_commentary"<br/>
     git push heroku master<br/>
-8) Open app in web-browser:<br/>
+9) Open app in web-browser:<br/>
     heroku open<br/>
 
