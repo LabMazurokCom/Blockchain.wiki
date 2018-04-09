@@ -8,9 +8,9 @@
     composer init <br/>
     (follow the instructions of Composer)
 6) Login to Heroku:<br/>
-    heroku login
-    e-mail:
-    password:
+    heroku login<br/>
+    e-mail:<br/>
+    password:<br/>
 7) Preparing git:<br/>
     git init<br/>
     (if new applications is created) heroku create application_name<br/>
