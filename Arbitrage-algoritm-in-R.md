@@ -1,7 +1,8 @@
 Пример вычисления максимального дохода от арбитражной сделки в пакете R.
 Учитываются кумулятивные суммы ордеров (Bid, Ask), объем доступных средств и комиссия.
 
-[Arbitrage algoritm in R]( http://tpcg.io/wSjYbq )
+[Arbitrage algoritm in R](http://tpcg.io/wSjYbq)
+
 
 ### Пример графика.
 ![График дохода](https://d.radikal.ru/d42/1804/fa/c17d01830309.png)
