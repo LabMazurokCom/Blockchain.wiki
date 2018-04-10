@@ -19,7 +19,7 @@ R-скрипт считывает данные с "control.csv" файла:
 * "Profit Percent-Amount relation.png" - Процент прибыли в зависимости от объема средств. 
 
 ### Примеры графиков
-![Cumulative curves](https://c.radikal.ru/c08/1804/49/3ec395179073.png)
+![Cumulative curves](https://a.radikal.ru/a37/1804/e2/df5a36b0591e.png)
 ![Price-Amount](https://a.radikal.ru/a37/1804/94/ad936cc8d298.png)
 ![Profit-Amount](https://d.radikal.ru/d35/1804/85/685962d70416.png)
 ![Percent](https://c.radikal.ru/c27/1804/b8/a007fbc841f9.png)
