@@ -13,6 +13,7 @@ R-скрипт считывает данные с "control.csv" файла:
 Результат записывается в файл "maxprofit.csv":
 * Amount.USD - оптимальный объем для операции покупка-продажа в USD.
 * Profit.USD - величина прибыли в USD.
+
 ![Result](https://github.com/LabMazurokCom/Blockchain/blob/master/Arbitrage/Algorithm%20R/Result.PNG)
 
 Для наглядности записываются 4 графика в файлы:
