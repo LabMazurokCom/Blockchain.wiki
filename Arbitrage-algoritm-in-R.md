@@ -1,7 +1,7 @@
 Пример вычисления максимального дохода от арбитражной сделки в пакете R.
 Учитываются кумулятивные суммы ордеров Bid и Ask, объем доступных средств и комиссия.
 
-[Ссылка](https://github.com/LabMazurokCom/Blockchain/blob/master/Arbitrage/Arbitrage_in_R.zip) на файлы скрипта и "сопутствующие" файлы (данные, результат) в репозитарии.
+[Ссылка](https://github.com/LabMazurokCom/Blockchain/tree/master/Arbitrage/Algorithm%20R) на файлы скрипта и "сопутствующие" файлы (данные, результат) в репозитарии.
 
 R-скрипт считывает данные с "control.csv" файла:
 * Amount_USD - объем доступных средств в USD;
@@ -13,6 +13,7 @@ R-скрипт считывает данные с "control.csv" файла:
 Результат записывается в файл "maxprofit.csv":
 * Amount.USD - оптимальный объем для операции покупка-продажа в USD.
 * Profit.USD - величина прибыли в USD.
+![Result](https://github.com/LabMazurokCom/Blockchain/blob/master/Arbitrage/Algorithm%20R/Result.PNG)
 
 Для наглядности записываются 4 графика в файлы:
 * "Cumulative curves.png" - Кумулятивные объемы Bid и Ask;
@@ -21,8 +22,8 @@ R-скрипт считывает данные с "control.csv" файла:
 * "Profit Percent-Amount relation.png" - Процент прибыли в зависимости от объема средств. 
 
 ### Примеры графиков
-![Cumulative curves](https://a.radikal.ru/a37/1804/e2/df5a36b0591e.png)
-![Price-Amount](https://a.radikal.ru/a37/1804/94/ad936cc8d298.png)
-![Profit-Amount](https://d.radikal.ru/d35/1804/85/685962d70416.png)
-![Percent](https://c.radikal.ru/c27/1804/b8/a007fbc841f9.png)
+![Cumulative curves](https://github.com/LabMazurokCom/Blockchain/blob/master/Arbitrage/Algorithm%20R/Cumulative%20curves.png)
+![Price-Amount](https://github.com/LabMazurokCom/Blockchain/blob/master/Arbitrage/Algorithm%20R/Price-Amount%20relation.png)
+![Profit-Amount](https://github.com/LabMazurokCom/Blockchain/blob/master/Arbitrage/Algorithm%20R/Profit-Amount%20relation.png)
+![Percent](https://github.com/LabMazurokCom/Blockchain/blob/master/Arbitrage/Algorithm%20R/Profit%20Percent-Amount%20relation.png)
 
