@@ -1,4 +1,6 @@
 ### Intro
+Website: https://www.bitstamp.net/
+
 Documentation: https://www.bitstamp.net/api/
 
 Limits: 600 requests per 10 minutes.
