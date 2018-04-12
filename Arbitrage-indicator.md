@@ -13,6 +13,8 @@
 
 Отметим, что в этот день показания индекса превышали **5%** на фоне роста курса BTC на 1,000$.
 
+![BTC](https://github.com/LabMazurokCom/Blockchain/blob/master/Arbitrage/Pictures/BTC.JPG)
+
 ### Profit
 
 Максимальная величина потенциального дохода от арбитражной сделки.
