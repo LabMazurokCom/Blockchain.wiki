@@ -17,7 +17,7 @@ If limit is set to 0 then all orders will be returned.
 
 Response: JSON
 
-'''javascript
+<pre>
 {
     "lastUpdateId": 1027024,
     "bids": [
@@ -34,7 +34,7 @@ Response: JSON
         ]
     ]
 }
-'''
+</pre>
 
 ### Tickers
 
