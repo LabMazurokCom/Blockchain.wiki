@@ -43,4 +43,20 @@ function fancyAlert(arg) {
     $.facebox({div:'#foo'})
   }
 }
+{
+    "lastUpdateId": 1027024,
+    "bids": [
+        [
+            "4.00000000", // PRICE
+            "431.00000000", // QTY
+            [] // Ignore.
+        ]
+    ],
+    "asks": [
+        [
+            "4.00000200",
+            "12.00000000", []
+        ]
+    ]
+}
 ```
