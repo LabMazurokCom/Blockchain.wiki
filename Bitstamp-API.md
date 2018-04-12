@@ -30,7 +30,7 @@ Response: JSON
 ```
 
 
-### Tickers
+### Ticker
 https://www.bitstamp.net/api/v2/ticker/btcusd
 
 Response: JSON
