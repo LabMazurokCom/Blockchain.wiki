@@ -22,3 +22,5 @@
 Объем средств необходимый для сделки с получением потенциального дохода.
 
 ### Number of trades
+
+![Scree](https://github.com/LabMazurokCom/Blockchain/blob/master/Arbitrage/Pictures/Scree.jpg)
