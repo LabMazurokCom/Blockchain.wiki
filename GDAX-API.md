@@ -75,8 +75,7 @@ Response for level 3:
 ```
 
 ### Ticker
-
-Ticker is snapshot information about the last trade (tick), best bid/ask and 24h volume.
+Snapshot information about the last trade (tick), best bid/ask and 24h volume.
 
 Response:
 
