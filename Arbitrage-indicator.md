@@ -23,4 +23,4 @@
 
 ### Number of trades
 
-![Scree](https://github.com/LabMazurokCom/Blockchain/blob/master/Arbitrage/Pictures/Scree.jpg)
+![Yield](https://github.com/LabMazurokCom/Blockchain/blob/master/Arbitrage/Pictures/Yield.gif)
