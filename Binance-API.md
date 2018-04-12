@@ -7,8 +7,6 @@ Documentation: https://github.com/binance-exchange/binance-official-api-docs/blo
 
 Limits: 1200 requests per minute.
 
-Timestamps: ms (milliseconds).
-
 
 ### Order book
 https://api.binance.com/api/v1/depth?symbol=BTCUSDT&limit=50
