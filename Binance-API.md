@@ -15,7 +15,7 @@ Valid limits: 5, 10, 20, 50, 100, 500, 1000
 
 If limit is set to 0 then all orders will be returned.
 
-Response: JSON
+Response:
 
 ```javascript
 {
@@ -37,9 +37,11 @@ Response: JSON
 ```
 
 ### Ticker
+Best price/quantity on the order book for a symbol.
+
 https://api.binance.com/api/v3/ticker/bookTicker?symbol=BTCUSDT
 
-Response: JSON
+Response:
 
 ```javascript
 {
