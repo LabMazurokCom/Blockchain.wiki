@@ -1,7 +1,10 @@
 Intro
 Base endpoint: https://api.binance.com
+
 Documentation: https://github.com/binance-exchange/binance-official-api-docs/blob/master/rest-api.md
+
 Limits: 1200 requests per minute.
+
 
 Order book
 https://api.binance.com/api/v1/depth?symbol=BTCUSDT&limit=50
