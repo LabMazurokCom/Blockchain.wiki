@@ -5,8 +5,6 @@ Documentation: https://www.bitstamp.net/api/
 
 Limits: 600 requests per 10 minutes.
 
-Timestamps: ms (milliseconds).
-
 
 ### Order book
 https://www.bitstamp.net/api/v2/order_book/btcusd/
