@@ -11,9 +11,7 @@
 ### Percentage change
 Вычисляется по формуле (Max_Bid - Min_Ask)/Min_Ask
 
-Отметим, что в этот день показания индекса превышали 5% на фоне роста курса BTC на 1,000$.
-
-![5%](https://github.com/LabMazurokCom/Blockchain/blob/master/Arbitrage/Pictures/Screenshot_2018-04-12.png)
+Отметим, что в этот день показания индекса превышали **5%** на фоне роста курса BTC на 1,000$.
 
 ### Profit
 
