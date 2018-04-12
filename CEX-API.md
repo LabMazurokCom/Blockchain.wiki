@@ -7,7 +7,7 @@ Limits: UNKNOWN.
 ### Order book
 https://cex.io/api/order_book/BTC/USD/?depth=50
 
-If limit is set to 0 then all orders will be returned.
+If limit is omitted then all orders will be returned.
 
 Response: JSON
 
