@@ -7,6 +7,28 @@ Timestamps: ms (milliseconds).
 
 
 ### Order book
+https://www.bitstamp.net/api/v2/order_book/btcusd/
+
+Response: JSON
+
+```javascript
+{
+    'timestamp': '1523543859',
+    'bids': [
+        ['7679.39', '1.00000000'],
+        ['7678.69', '3.29966991'],
+        ...
+    ],
+    'asks': [
+        ['7684.90', '0.94800000'],
+        ['7685.00', '1.81480172'],
+        ...
+    ]
+}
+```
+
+
+### Tickers
 https://www.bitstamp.net/api/v2/ticker/btcusd
 
 Response: JSON
@@ -25,29 +47,14 @@ Response: JSON
 }
 ```
 
+<pre>
 last	Last BTC price.
-
 high	Last 24 hours price high.
-
 low	Last 24 hours price low.
-
 vwap	Last 24 hours volume weighted average price.
-
 volume	Last 24 hours volume.
-
 bid	Highest buy order.
-
 ask	Lowest sell order.
-
 timestamp	Unix timestamp date and time.
-
 open	First price of the day.
-
-
-### Tickers
-https://api.binance.com/api/v3/ticker/bookTicker?symbol=BTCUSDT
-
-Response: JSON
-
-```javascript
-```
+</pre>
