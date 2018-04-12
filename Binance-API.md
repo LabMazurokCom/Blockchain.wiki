@@ -17,26 +17,6 @@ If limit is set to 0 then all orders will be returned.
 
 Response: JSON
 
-<pre>
-{
-    "lastUpdateId": 1027024,
-    "bids": [
-        [
-            "4.00000000", // PRICE
-            "431.00000000", // QTY
-            [] // Ignore.
-        ]
-    ],
-    "asks": [
-        [
-            "4.00000200",
-            "12.00000000", []
-        ]
-    ]
-}
-</pre>
-
-### Tickers
 ```javascript
 {
     "lastUpdateId": 1027024,
@@ -53,5 +33,20 @@ Response: JSON
             "12.00000000", []
         ]
     ]
+}
+```
+
+### Tickers
+https://api.binance.com/api/v3/ticker/bookTicker?symbol=BTCUSDT
+
+Response: JSON
+
+```javascript
+{
+    'symbol': 'BTCUSDT',
+    'bidPrice': '7696.06000000',
+    'bidQty': '1.51625500',
+    'askPrice': '7699.00000000',
+    'askQty': '0.24470600'
 }
 ```
