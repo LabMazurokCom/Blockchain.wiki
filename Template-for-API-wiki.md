@@ -5,8 +5,6 @@ Documentation:
 
 Limits: .
 
-Timestamps: .
-
 
 ### Order book
 
