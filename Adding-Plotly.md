@@ -1,12 +1,12 @@
 Add this to page header:
-'''html
+```html
 <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
-'''
+```
 
 Create <div> element with some id "some_id".
 
 Add
-'''html
+```html
 <script>
 	               	var trace = {
 						x: response_json.amount_points,
@@ -25,4 +25,4 @@ Add
 					};
 					Plotly.newPlot('plot', data, layout);
 </script>
-'''
+```
