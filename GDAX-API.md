@@ -1,0 +1,82 @@
+### Intro
+Website: https://www.gdax.com/
+
+Documentation: https://docs.gdax.com/
+
+Limits: UNKNOWN.
+
+
+### Order book
+
+https://api.gdax.com/products/BTC-USD/book?level=2
+
+By default, only the inside (i.e. best) bid and ask are returned. This is equivalent to a book depth of 1 level. If you would like to see a larger order book, specify the level query parameter.
+
+If a level is not aggregated, then all of the orders at each price will be returned. Aggregated levels return only one size for each active price (as if there was only a single order for that size at the level).
+
+Level | Description
+--- | ---
+1 | Only the best bid and ask
+2 | Top 50 bids and asks (aggregated)
+3 | Full order book (non aggregated)
+
+Levels 1 and 2 are aggregated. The size field is the sum of the size of the orders at that price, and num-orders is the count of orders at that price; size should not be multiplied by num-orders.
+
+Level 3 is non-aggregated and returns the entire order book.
+
+* Response for level 1: 
+
+```javascript
+{
+    "sequence": "3",
+    "bids": [
+        [ price, size, num-orders ],
+    ],
+    "asks": [
+        [ price, size, num-orders ],
+    ]
+}
+```
+
+* Response for level 2:
+
+```javascript
+{
+    "sequence": "3",
+    "bids": [
+        [ price, size, num-orders ],
+        [ "295.96", "4.39088265", 2 ],
+        ...
+    ],
+    "asks": [
+        [ price, size, num-orders ],
+        [ "295.97", "25.23542881", 12 ],
+        ...
+    ]
+}
+```
+
+Response for level 3:
+
+```javascript
+{
+    "sequence": "3",
+    "bids": [
+        [ price, size, order_id ],
+        [ "295.96","0.05088265","3b0f1225-7f84-490b-a29f-0faef9de823a" ],
+        ...
+    ],
+    "asks": [
+        [ price, size, order_id ],
+        [ "295.97","5.72036512","da863862-25f4-4868-ac41-005d11ab0a5f" ],
+        ...
+    ]
+}
+```
+
+### Ticker
+
+Response:
+
+```javascript
+```
