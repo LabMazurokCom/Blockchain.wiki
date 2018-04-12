@@ -32,7 +32,7 @@ Response: JSON
 ```
 
 | Field | Value Type | Meaning |
-| ----- | ---------- | ------- |
+| ----- | --------------- | ------- |
 | timestamp | number | UNIX timestamp |
 | bids | [ number ] | |	
 | asks | [ number ] | |	
