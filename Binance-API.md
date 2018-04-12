@@ -38,11 +38,6 @@ Response: JSON
 
 ### Tickers
 ```javascript
-function fancyAlert(arg) {
-  if(arg) {
-    $.facebox({div:'#foo'})
-  }
-}
 {
     "lastUpdateId": 1027024,
     "bids": [
