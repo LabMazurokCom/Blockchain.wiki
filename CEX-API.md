@@ -34,8 +34,8 @@ Response: JSON
 | Field | Type | Meaning |
 | ----- | ---- | ------- |
 | timestamp | number | UNIX timestamp |
-| bids | [ number ] | |	
-| asks | [ number ] | |	
+| bids | [number] | |	
+| asks | [number] | |	
 | pair | string | Pair name symbol1:symbol2 |
 | id | integer | Incremental version id of order-book snapshot, may be used to check if order-book changed |
 | sell_total | string | Total available in symbol1 (e.g. BTC) |
