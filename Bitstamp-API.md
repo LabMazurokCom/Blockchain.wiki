@@ -9,7 +9,7 @@ Limits: 600 requests per 10 minutes.
 ### Order book
 https://www.bitstamp.net/api/v2/order_book/btcusd/
 
-Response: JSON
+Response:
 
 ```javascript
 {
@@ -31,7 +31,7 @@ Response: JSON
 ### Ticker
 https://www.bitstamp.net/api/v2/ticker/btcusd
 
-Response: JSON
+Response:
 
 ```javascript
 {
