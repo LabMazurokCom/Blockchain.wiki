@@ -1,4 +1,6 @@
 ### Intro
+Website: https://www.binance.com/
+
 Base endpoint: https://api.binance.com
 
 Documentation: https://github.com/binance-exchange/binance-official-api-docs/blob/master/rest-api.md
