@@ -1,7 +1,7 @@
 These exchanges are used to obtain ticker/order_book data:
-* Binance (USDT)
-* Bitstamp (USD)
-* CEX (USD)
+* [Binance](https://github.com/LabMazurokCom/Blockchain/wiki/Binance-API) (USDT)
+* [Bitstamp](https://github.com/LabMazurokCom/Blockchain/wiki/Bitstamp-API) (USD)
+* [CEX](https://github.com/LabMazurokCom/Blockchain/wiki/CEX-API) (USD)
 * EXMO (USD)
 * EXMO (USDT)
 * GDAX (USD)
