@@ -38,7 +38,7 @@ Response: JSON
 }
 ```
 
-### Tickers
+### Ticker
 https://api.binance.com/api/v3/ticker/bookTicker?symbol=BTCUSDT
 
 Response: JSON
