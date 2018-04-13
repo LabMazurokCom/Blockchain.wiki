@@ -8,7 +8,7 @@ Limits: .
 
 ### Order book
 
-Response: JSON
+Response:
 
 ```javascript
 ```
@@ -16,7 +16,7 @@ Response: JSON
 
 ### Ticker
 
-Response: JSON
+Response:
 
 ```javascript
 ```
