@@ -7,7 +7,9 @@
 ![Plot](https://github.com/LabMazurokCom/Blockchain/blob/master/Arbitrage/Pictures/OnLine_Profit_Amount.png)
 
 ### Percentage change:
-Вычисляется по формуле (Max_Bid - Min_Ask)/Min_Ask
+Вычисляется по формуле
+
+![(Max_Bid - Min_Ask)/Min_Ask](http://mathurl.com/y89rtca4.png)
 
 Отметим, что 12.04.2018 показания этого индекса превышали **5%** на фоне роста курса BTC на 1,000$. Объем торгов также значительно вырос (см. график ниже). Возможность арбитража с высоким процентом доходности сохранялась в течении нескольких часов.
 
