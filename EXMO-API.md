@@ -14,7 +14,7 @@ https://api.exmo.com/v1/order_book/?pair=BTC_USD&limit=50
 
 **N.B.** They also have BTC_USDT pair.
 
-Response: JSON
+Response:
 
 ```javascript
 {
@@ -55,9 +55,9 @@ ask | the list of sell orders where every field is: price, quantity and amount
 
 https://api.exmo.com/v1/ticker
 
-Response: JSON
-
 **N.B.** Returns all pairs at once.
+
+Response:
 
 ```javascript
 {
