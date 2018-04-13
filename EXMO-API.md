@@ -10,6 +10,8 @@ Limits: UNKNOWN.
 
 https://api.exmo.com/v1/order_book/?pair=BTC_USD&limit=50
 
+**N.B.** Maximum limit is 1000.
+
 **N.B.** They also have BTC_USDT pair.
 
 Response: JSON
@@ -39,7 +41,6 @@ Response: JSON
 
 Field | Meaning
 --- | ---
-	
 ask_quantity | the sum of all quantity values in sell orders
 ask_amount | the sum of all total sum values in sell orders
 ask_top | minimum sell price
@@ -52,7 +53,48 @@ ask | the list of sell orders where every field is: price, quantity and amount
 
 ### Ticker
 
+https://api.exmo.com/v1/ticker
+
 Response: JSON
 
+**N.B.** Returns all pairs at once.
+
 ```javascript
+{
+    'BTC_USD': {
+        'buy_price': '8174.9999999',
+        'sell_price': '8175',
+        'last_trade': '8175',
+        'high': '8235.99651404',
+        'low': '7476.99957425',
+        'avg': '7823.90003812',
+        'vol': '1626.36514197',
+        'vol_curr': '13295535.03545099',
+        'updated': 1523621733
+    },
+    'BCH_ETH': {
+        'buy_price': '1.50766132',
+        'sell_price': '1.50991226',
+        'last_trade': '1.504646',
+        'high': '1.572',
+        'low': '1.457',
+        'avg': '1.50363679',
+        'vol': '210.72959741',
+        'vol_curr': '316.15761499',
+        'updated': 1523621732
+    },
+    ...
+}
 ```
+
+Field | Meaning
+--- | ---
+high | maximum deal price within the last 24 hours
+low | minimum deal price within the last 24 hours
+avg | average deal price within the last 24 hours
+vol | the volume of deals within the last 24 hours
+vol_curr | the total value of all deals within the last 24 hours
+last_trade | last deal price
+buy_price | current maximum buy price
+sell_price | current minimum sell price
+updated | date and time of data update
