@@ -15,7 +15,7 @@ ans = db.child('level1').child('level2').shallow().get().val() # <class 'dict_ke
 ```
 
 3) Getting key of some data entry
-3.1) 
+3.1.
 Code:
 ```python
 db.child('level1').remove()
