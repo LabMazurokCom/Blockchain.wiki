@@ -67,3 +67,31 @@ Result:
 dict_keys(['1524745508644952', '1524745508977775', '1524745509282224'])
 OrderedDict([('1524745508644952', {'a': 7, 'b': 5}), ('1524745508977775', {'a': 10, 'b': 2}), ('1524745509282224', {'a': 5, 'b': 4})])
 ```
+
+5) Yet another way to add data
+
+Code:
+
+```python
+data = {}
+i = 0
+path = '/level1/level2/'
+while i < 3:
+    i += 1
+    key = str(int(time() * 10**6))
+    data[path+key] = {'a': randint(0,10), 'b': randint(0,10)}
+db.update(data)
+print(db.shallow().get().val())
+print(db.child('level1').shallow().get().val())
+print(db.child('level1').child('level2').shallow().get().val())
+print(db.child('level1').child('level2').get().val())
+```
+
+Result:
+
+```python
+dict_keys(['level1'])
+dict_keys(['level2'])
+dict_keys(['1524749403229150', '1524749403229189', '1524749403229198'])
+OrderedDict([('1524749403229150', {'a': 4, 'b': 1}), ('1524749403229189', {'a': 6, 'b': 10}), ('1524749403229198', {'a': 6, 'b': 4})])
+```
