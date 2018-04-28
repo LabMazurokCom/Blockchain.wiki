@@ -71,3 +71,9 @@ profit_points: are generated during arbitrage estimation, used for plotting
 ticker: best prices on each exchange
 
 trade_cnt: number of matching pairs in united order book, needn't be equal to length of "orders" array
+
+### To Be Done ###
+* Unified prices representation in ticker
+* Do we really need trade_cnt?
+* Perhaps we should use Firebase-generated key and add timestamp as a field?
+* Do we need to log data which is used for plotting only?
