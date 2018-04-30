@@ -73,10 +73,39 @@ Each line of Procfile has to contain exactly one process type in the wollowing f
 
 where
 
-**<process type>** is an alphanumeric string, a name for your command (clock, release, urgentworker, web, worker) etc.
+**process type** is an alphanumeric string, a name for your command (clock, release, urgentworker, web, worker) etc.
 
-**<command>** is a command line to launch the process.
+**command** is a command line to launch the process.
 
 > The web process type is special as it’s the only process type that will receive HTTP traffic from Heroku’s routers.
 > The release process type is special and is used to run a release phase command.
 > Other process types can be named arbitrarily.
+
+Here's an example:
+```
+
+```
+
+***
+
+Initialize a Git repository (this has to be done only once):
+
+```
+git init
+```
+
+Add a remote to your local repository:
+
+```
+heroku git:remote -a your_application_name
+```
+
+***
+
+Deploy your app to Heroku:
+
+```git
+git add .
+git commit -m "Your commit text"
+git push heroku master
+```
