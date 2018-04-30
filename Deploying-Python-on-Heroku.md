@@ -83,7 +83,7 @@ where
 
 Here's an example:
 ```
-
+web: python logger.py -l 50 btc_usd 
 ```
 
 ***
@@ -109,3 +109,28 @@ git add .
 git commit -m "Your commit text"
 git push heroku master
 ```
+
+***
+
+Run your app with [one-off dyno](https://devcenter.heroku.com/articles/one-off-dynos#one-off-dyno-execution-syntax) or [scale the process types](https://devcenter.heroku.com/articles/procfile#scaling-a-process-type) mentioned in Procfile.
+
+Here's an example of running "arbitrage-logger" app in background with one-off dyno:
+
+```
+heroku run:detached --app arbitrage-logger python logger.py -l 50 btc_usd
+```
+
+Here's an example of scaling a working process type:
+
+```
+heroku ps:scale worker=1
+```
+
+There are certain limits for scaling dynos:
+> The free and hobby dyno types only support a maximum of one dyno running per process type. Additionally, applications using a free dyno type are limited to a maximum of two concurrent running dynos.
+> By default, all applications are limited to 100 dynos. Additionally, a process type can’t be scaled to more than 10 dynos for performance dynos.
+> If the account is not verified, then it cannot have more than 3 one-off dynos of type free or hobby running concurrently. Accounts that aren’t verified can’t create one-off standard or one-off performance dynos.
+> For verified accounts, no more than 5 one-off dynos of each performance dyno size can run concurrently (e.g., 5 performance-m and 5 performance-l).
+> Standard-1x and standard-2x have a limit of 50 concurrent one-off dynos.
+
+Remember also that free dynos will go to sleep after 30 minutes of inactivity. If an app running on a free dyno has to run continuously then sleeping shoul be handled somehow.
