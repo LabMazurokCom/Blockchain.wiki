@@ -82,8 +82,9 @@ Each line of Procfile has to contain exactly one process type in the wollowing f
 > Other process types can be named arbitrarily.
 
 Here's an example:
+
 ```
-web: python logger.py -l 50 btc_usd 
+worker: python logger.py -l 50 btc_usd 
 ```
 
 ***
@@ -104,7 +105,7 @@ heroku git:remote -a your_application_name
 
 Deploy your app to Heroku:
 
-```git
+```
 git add .
 git commit -m "Your commit text"
 git push heroku master
@@ -127,6 +128,7 @@ heroku ps:scale worker=1
 ```
 
 There are certain limits for scaling dynos:
+
 > The free and hobby dyno types only support a maximum of one dyno running per process type. Additionally, applications using a free dyno type are limited to a maximum of two concurrent running dynos.
 
 > By default, all applications are limited to 100 dynos. Additionally, a process type can’t be scaled to more than 10 dynos for performance dynos.
