@@ -89,6 +89,18 @@ worker: python logger.py -l 50 btc_usd
 
 ***
 
+Probably you will also want to add .gitignore file so that git will ignore your virtual environment, temporary files etc. This file could look like this:
+```
+Include/
+Lib/
+Scripts/
+pip-selfcheck.json
+pyvenv.cfg
+test.py
+```
+
+***
+
 Initialize a Git repository (this has to be done only once):
 
 ```
