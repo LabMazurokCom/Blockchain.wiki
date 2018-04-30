@@ -28,7 +28,7 @@ https://devcenter.heroku.com/articles/renaming-apps
 
 
 ***
-Install git following these instructions
+Install git following these instructions:
 
 https://git-scm.com/book/en/v2/Getting-Started-Installing-Git.
 
@@ -44,26 +44,26 @@ It will clone the app folder to your current working directory. Of course you ha
 
 ***
 
-Python application needs a couple of files which specify its dependencies and the way Heroku has to run it.
+Python application needs a couple of files which specify its dependencies and the way Heroku must run it.
 
-List all the necessary Python modules in requirements.txt file. You can optionally specify the module version. Here's an example:
+List all the necessary Python modules in requirements.txt file. You can optionally specify the exact or minimal module version. Here's an example:
 ```
 aiohttp==3.1.3
 async-timeout>=2.0
 pyrebase
 ```
 
-One way to automate creation of this file is to run this command in command line:
+One way to automate the creation of this file is to run
 
 ```
 pip freeze > requirements.txt
 ```
 
-It's definitely not the best option since it will write ALL the modules installed. 
+from command line. But it's definitely not the best option since it will mention ALL the modules installed. 
 
-* * *
+***
 
-You will also need to a special file called Procfile. Citation from Heroku docs:
+You will also need to a special file called Procfile. Here's the description from [Heroku docs](https://devcenter.heroku.com/articles/procfile):
 
 > It should be named Procfile exactly, and not anything else. For example, Procfile.txt is not valid. The file should be a simple text file.
 > The file must be placed in the root directory of your application. It will not function if placed in a subdirectory.
