@@ -64,3 +64,19 @@ from command line. But it's definitely not the best option since it will mention
 You will also need a special file called Procfile. Here's the description from [Heroku docs](https://devcenter.heroku.com/articles/procfile):
 
 > It should be named Procfile exactly, and not anything else. For example, Procfile.txt is not valid. The file should be a simple text file. The file must be placed in the root directory of your application. It will not function if placed in a subdirectory.
+
+Each line of Procfile has to contain exactly one process type in the wollowing format:
+
+```
+<process type>: <command>
+```
+
+where
+
+**<process type>** is an alphanumeric string, a name for your command (clock, release, urgentworker, web, worker) etc.
+
+**<command>** is a command line to launch the process.
+
+> The web process type is special as it’s the only process type that will receive HTTP traffic from Heroku’s routers.
+> The release process type is special and is used to run a release phase command.
+> Other process types can be named arbitrarily.
