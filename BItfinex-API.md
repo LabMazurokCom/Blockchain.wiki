@@ -6,6 +6,10 @@ Documentation: https://bitfinex.readme.io/v1/reference
 
 Limits: UNKNOWN
 
+### List of symbols
+
+https://api.bitfinex.com/v1/symbols
+
 ### Order book
 
 https://api.bitfinex.com/v1/book/btcusd?limit_bids=10&limit_asks=10&group=1
