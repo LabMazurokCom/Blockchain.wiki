@@ -6,6 +6,10 @@ Documentation: https://www.kraken.com/help/api
 
 Limits: Tier 2 users have a maximum of 15 and their count gets reduced by 1 every 3 seconds.
 
+### List of symbols
+
+https://api.kraken.com/0/public/AssetPairs
+
 ### Order book
 
 https://api.kraken.com/0/public/Depth?pair=XBTEUR&count=50
