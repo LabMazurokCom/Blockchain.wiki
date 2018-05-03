@@ -6,6 +6,10 @@ Documentation: https://support.bittrex.com/hc/en-us/articles/115003723911-Develo
 
 Limits: 500 open orders and 200,000 orders a day
 
+### List of symbols
+
+https://bittrex.com/api/v1.1/public/getmarkets
+
 ### Order book
 
 https://bittrex.com/api/v1.1/public/getorderbook?market=BTC-LTC&type=both
