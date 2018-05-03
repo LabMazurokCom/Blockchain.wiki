@@ -6,6 +6,11 @@ Documentation: https://poloniex.com/support/api/
 
 Limits: 6 req/sec
 
+### List of symbols
+
+Can be taken from Ticker
+https://poloniex.com/public?command=returnTicker
+
 ### Order book
 
 https://poloniex.com/public?command=returnOrderBook&currencyPair=BTC_NXT&depth=10
