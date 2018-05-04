@@ -54,9 +54,10 @@ https://arbitrage-logger.firebaseio.com/log_btc_usd.json?orderBy=%22$key%22&limi
 
 ### Fields ###
 
+Each key is a Unix timestamp in milliseconds (1s = 1000ms).
+
 Field | Description
 --- | ---
-key | Unix timestamp in milliseconds (1s = 1000ms)
 amount | sum of all ask orders for current arbitrage opportunities
 amount_points | are generated during arbitrage estimation, used for plotting
 optimal point | "smart" estimation of profit to volume estimation
