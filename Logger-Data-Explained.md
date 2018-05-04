@@ -54,23 +54,17 @@ https://arbitrage-logger.firebaseio.com/log_btc_usd.json?orderBy=%22$key%22&limi
 
 ### Fields ###
 
-key: Unix timestamp in milliseconds (1s = 1000ms)
-
-amount: sum of all ask orders for current arbitrage opportunities
-
-amount_points: are generated during arbitrage estimation, used for plotting
-
-optimal point: "smart" estimation of profit to volume estimation
-
-orders: which orders should be put on which exchanges
-
-profit: maximum profit which can be obtained with current arbitrage opportunities
-
-profit_points: are generated during arbitrage estimation, used for plotting
-
-ticker: best prices on each exchange
-
-trade_cnt: number of matching pairs in united order book, needn't be equal to length of "orders" array
+Field | Description
+--- | ---
+key | Unix timestamp in milliseconds (1s = 1000ms)
+amount | sum of all ask orders for current arbitrage opportunities
+amount_points | are generated during arbitrage estimation, used for plotting
+optimal point | "smart" estimation of profit to volume estimation
+orders | which orders should be put on which exchanges
+profit | maximum profit which can be obtained with current arbitrage opportunities
+profit_points | are generated during arbitrage estimation, used for plotting
+ticker | best prices on each exchange
+trade_cnt | number of matching pairs in united order book, needn't be equal to length of "orders" array
 
 ### To Be Done ###
 * Unified prices representation in ticker
