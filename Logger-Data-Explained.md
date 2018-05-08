@@ -56,6 +56,11 @@ https://arbitrage-logger.firebaseio.com/log_btc_usd.json?orderBy=%22$key%22&limi
 
 Each key is a Unix timestamp in milliseconds (1s = 1000ms).
 
+Request | Description
+--- | ---
+limitToLast | how many records do you want
+print=pretty | adds new lines and indents to understand the text 
+
 Field | Description
 --- | ---
 amount | sum of all ask orders for current arbitrage opportunities
