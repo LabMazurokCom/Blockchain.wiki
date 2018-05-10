@@ -9,6 +9,8 @@
 * ETC - 0,01 ETC 
 * NEO - 0 
 * XRP - 0,25 XRP 
+Можно забирать существующий ордер частично? Да/Нет <span style="color:red"> *some emphasized markdown text*</span>
+Покупка может быть частичной 
  
 # Bittrex
 Торги в бирже 0.25 %
