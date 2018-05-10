@@ -62,3 +62,94 @@ Response: JSON
     'ask': 7620.8
 }
 ```
+
+### Place order
+
+https://cex.io/api/place_order/{symbol1}/{symbol2}
+
+Parameters
+
+Position|Name|Type|Description
+---|---|---|---
+path|symbol1|string|The first currency code
+path|symbol2|string|The second currency code
+body|body|PlaceOrderRequest
+
+Body example 
+
+```javascript
+{
+  "key": "HLixH1aYdOIWOoRyoHkFpHlawrM",
+  "signature": "0BDEDB9339DCE83D46F09A1527663762B52C8B12BCD1910E685BEAFEEABECFF9",
+  "nonce": "1513175715",
+  "type": "buy",
+  "amount": 12,
+  "price": 1155.67
+}
+```
+
+Body parameters
+
+Name|Type|Description
+---|---|---
+key|string|Your own API key. To get an API key, go to Account -> API Access Tab. Set permissions and click "Generate key".
+signature|string|An HMAC-SHA256 encoded message containing - a nonce, user ID and API key. The HMAC-SHA256 code must be generated using a secret key that was generated with your API key. This code must be converted to its hexadecimal representation (64 uppercase characters).
+nonce|string|The nonce is a regular integer number. It must be increasing with every request you make. Read more about it here. Example - if you set nonce to 1 in your first request, you must set it to at least 2 in your second request. You are not required to start with 1. A common practice is to use unix time for that parameter.
+order_type|string|Probably not used. See example	
+type|string|Order type
+amount|number|amount
+price|string|price
+
+
+**Responses**
+
+Code 200: OK
+
+Schema: ShortOrder (some fields omitted)
+
+Name|Type|Description
+---|---|---
+id|string|order id
+time|string|timestamp
+type|string|Order type
+price|string|price
+amount|string|amount
+pending|string|pending amount (if partially executed)
+symbol1|string|Currency code
+symbol2|string|Currency code
+symbol1Amount|string	
+symbol2Amount|string
+
+Examples
+
+application/json
+
+```javascript
+{
+  "complete": false,
+  "id": "89067468",
+  "time": 1512054972480,
+  "pending": "12.00000000",
+  "amount": "12.00000000",
+  "type": "buy",
+  "price": "1155.67"
+}
+```
+
+application/json, market order
+
+```javascript
+{
+  "symbol2Amount": "10000",
+  "symbol1Amount": "19970000",
+  "time": 1506615736816,
+  "message": "Your order has been completed. Bought 0.19970000 BTC for 100.00 USD",
+  "type": "buy",
+  "id": "88640269"
+}
+```
+
+### Cancel order
+
+https://cex.io/api/cancel_order/
+
