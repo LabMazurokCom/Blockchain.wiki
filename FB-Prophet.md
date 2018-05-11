@@ -2,4 +2,5 @@ Facebook Prophet разработан для прогнозирования ра
 
 Справочная информация по FB Prophet
 [Quick Start](https://facebook.github.io/prophet/docs/quick_start.html)
+
 [Forecasting at Scale](https://peerj.com/preprints/3190v2.pdf)
