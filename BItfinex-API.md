@@ -140,3 +140,8 @@ Taker fees are paid when you remove liquidity from our order book by placing any
 
 
 Note: If you place a hidden order, you will always pay the taker fee. If you place a limit order that hits a hidden order, you will always pay the maker fee.	
+
+
+
+
+_For all pairs on Bitfinex it is used 5 significant digits._
