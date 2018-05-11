@@ -5,3 +5,5 @@ Facebook Prophet разработан для прогнозирования ра
 [Quick Start](https://facebook.github.io/prophet/docs/quick_start.html)
 
 [Forecasting at Scale](https://peerj.com/preprints/3190v2.pdf)
+
+Пример прогнозирования цены BID для пары BTC-USD можно найти [здесь](https://github.com/LabMazurokCom/Blockchain/blob/master/Forecasting/BIDprice/BID_forecasting.ipynb).
