@@ -108,3 +108,31 @@ Trading rules: https://support.gdax.com/customer/portal/articles/2725970-trading
 1.8 A Limit Order with ‘post-only’ selected will only be posted to the Order Book if it would not be posted at the same price as an existing Order on the Order Book. A Limit Order with ‘post-only’ selected will always be a Maker Order.
 
 1.9 A Limit Order without ‘post-only’ selected will be immediately posted to the Order Book (subject to any Time in Force Instructions) and can result in a Maker Order or a Taker Order, or an Order that is partially a Maker Order and partially a Taker Order.
+
+***
+
+1.10 A Market Order is an Order to buy or sell a specified quantity of an Asset at the best available price of existing Orders on the Order Book. 
+
+1.11 There is no guarantee that a Market Order will Fill at the price specified. A Market Order may Fill at a number of different prices, based on the quantity of the Market Order and the quantities of the existing Orders on the Order Book at the time. 
+
+1.12 Depending on the volume and prices of Orders on the Order Book at the time when a Market Order is posted, the Market Order may Fill at a price less favorable than the most recent trade price, in some cases significantly so. This is commonly referred to as ‘slippage’. 
+
+1.13 A valid Market Order will be immediately posted to the Order Book. A Market Order is always a Taker Order.
+
+***
+
+1.19 Stop Orders and Limit Orders may be placed with one of the following Time in Force Instructions. 
+
+Good til canceled: if posted, the Order will remain on the Order Book until canceled by the Trader. This is the default Time in Force Instruction. 
+Immediate or Cancel: the Order will only be posted to the Order Book to the extent that it would be immediately Filled; any remaining quantity is canceled. This results in a Taker Order. 
+Fill or Kill: the Order will only be posted to the Order Book if it would be immediately and completely Filled. This results in a Taker Order.
+
+***
+
+1.21 (Taker Order) If an Order is posted to the Order Book at the same price as one or more existing Orders, it is a Taker Order which will result in an immediate Fill at that price, to the extent of the total quantity of those existing Orders.
+
+1.22 (Maker Order) To the extent that an Order is posted to the Order Book at a different price to all existing Orders, it is a Maker Order which will remain open at that price on the Order Book until: 
+
+It is canceled by the Trader; 
+It expires due to a Time in Force Instruction; or 
+It is completely Filled by one or more Taker Orders placed by another Trader at the same price.
