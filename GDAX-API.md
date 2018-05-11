@@ -90,3 +90,21 @@ Response:
   "time": "2015-11-14T20:46:03.511254Z"
 }
 ```
+
+### Fees
+
+### Matching and Execution
+
+Trading rules: https://support.gdax.com/customer/portal/articles/2725970-trading-rules
+
+1.5 A Trader may cancel an open Maker Order or Stop Order at any time before it is Filled. No fees are charged for canceled Orders.
+
+***
+
+1.6 A Limit Order is an Order to buy or sell a specified quantity of an Asset at a specified price. 
+
+1.7 A Limit Order will only ever Fill at the specified price or a better price. 
+
+1.8 A Limit Order with ‘post-only’ selected will only be posted to the Order Book if it would not be posted at the same price as an existing Order on the Order Book. A Limit Order with ‘post-only’ selected will always be a Maker Order.
+
+1.9 A Limit Order without ‘post-only’ selected will be immediately posted to the Order Book (subject to any Time in Force Instructions) and can result in a Maker Order or a Taker Order, or an Order that is partially a Maker Order and partially a Taker Order.
