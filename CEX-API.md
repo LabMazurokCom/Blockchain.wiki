@@ -63,6 +63,40 @@ Response: JSON
 }
 ```
 
+
+### Order types
+
+**Limit order**
+
+A limit order is placed to buy or sell a pre-defined amount of cryptocurrency at a set price. Execution of this order type is not guaranteed until a price requested by the placing user can be matched with an opposite order from another user. Until full execution, the order may be canceled by the user at any time. 
+
+These orders **may be partially completed** if there is currently not sufficient volume at a matching price to cover the entire order. The remainder of the order will be left open until closed by another matching order. The remainder of the order may be canceled as well, returning the remainder to user's balance. 
+
+The executed part of a limit order may not be reversed or returned. 
+
+
+**Market (immediate) order**
+
+Market order (instant order) involves buying or selling cryptocurrency immediately at the best available price. Selling with a market order is the same as Limit Order, except the best available price is used automatically. Market order is executed instantly in most cases (only a complete absence of orders in the order book will leave it hanging) and cannot be reversed. 
+
+
+Currency limits: https://cex.io/api/currency_limits
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### Place order
 
 https://cex.io/api/place_order/{symbol1}/{symbol2}
