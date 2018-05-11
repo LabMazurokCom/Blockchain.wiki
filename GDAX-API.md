@@ -123,9 +123,9 @@ Trading rules: https://support.gdax.com/customer/portal/articles/2725970-trading
 
 1.19 Stop Orders and Limit Orders may be placed with one of the following Time in Force Instructions. 
 
-Good til canceled: if posted, the Order will remain on the Order Book until canceled by the Trader. This is the default Time in Force Instruction. 
-Immediate or Cancel: the Order will only be posted to the Order Book to the extent that it would be immediately Filled; any remaining quantity is canceled. This results in a Taker Order. 
-Fill or Kill: the Order will only be posted to the Order Book if it would be immediately and completely Filled. This results in a Taker Order.
+* Good til canceled: if posted, the Order will remain on the Order Book until canceled by the Trader. This is the default Time in Force Instruction. 
+* Immediate or Cancel: the Order will only be posted to the Order Book to the extent that it would be immediately Filled; any remaining quantity is canceled. This results in a Taker Order. 
+* Fill or Kill: the Order will only be posted to the Order Book if it would be immediately and completely Filled. This results in a Taker Order.
 
 ***
 
@@ -133,6 +133,22 @@ Fill or Kill: the Order will only be posted to the Order Book if it would be imm
 
 1.22 (Maker Order) To the extent that an Order is posted to the Order Book at a different price to all existing Orders, it is a Maker Order which will remain open at that price on the Order Book until: 
 
-It is canceled by the Trader; 
-It expires due to a Time in Force Instruction; or 
-It is completely Filled by one or more Taker Orders placed by another Trader at the same price.
+* It is canceled by the Trader; 
+* It expires due to a Time in Force Instruction; or 
+* It is completely Filled by one or more Taker Orders placed by another Trader at the same price.
+
+***
+
+1.31 GDAX charges a fee for each Taker Order that is posted to the Order Book. The fee is charged in the Quote Asset and is calculated as a percentage of the Order quantity.
+
+1.32 The fee is charged by debiting the Trader’s Available Balance for the amount of the fee at the time that the Taker Order is posted.
+
+1.33 There is no fee for Maker Orders. 
+
+1.34 If an Order is posted to the Order Book partially as a Maker Order and partially as a Taker Order, a fee applies to the extent it is posted as a Taker order. 
+
+***
+
+1.45 - **Updating Order Minimums and Maximums**
+
+GDAX will periodically update these Order Minimums and Order Maximums to reflect the current state of our marketplace and the notional value of the assets.  We will provide Traders with 7 days notice via status.gdax.com prior to altering these values.
