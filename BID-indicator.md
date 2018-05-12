@@ -1,0 +1,1 @@
+Файл для тестирования индикатора с различными начальными условиями можно скачать [здесь](https://github.com/LabMazurokCom/Blockchain/blob/master/Forecasting/BID%20indicator/BID_indicator.ipynb).
