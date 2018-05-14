@@ -1,2 +1,7 @@
-If arbitrage was not fully successful, we have to rebalance our currency amounts by buying lack currency for best available price (maybe on several exchanges, using market orders). 
+* If arbitrage was not fully successful and sum of disbalance greater than some EPS, we have to rebalance our currency amounts by buying lack currency for best available price (maybe on several exchanges, using market orders). 
 
+* Field "wait" in configuration file for order cancelling if not executed. To cancel order immediately set 0.
+
+* Check if orders are correct after finishing matching. If order is not correct, ignore it.
+
+*
