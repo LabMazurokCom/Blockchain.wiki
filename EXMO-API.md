@@ -98,3 +98,28 @@ last_trade | last deal price
 buy_price | current maximum buy price
 sell_price | current minimum sell price
 updated | date and time of data update
+
+
+### Currency limits
+
+https://api.exmo.com/v1/pair_settings/
+
+
+### Order types
+
+**Buy order / sell order (smth similar to limit order on other exchanges?!)**
+
+User can set both price and quantity. (Can be executed partially?!) 
+
+**Buy market order / sell market order**
+
+User can set only quantity of base currency to buy or to sell respectively
+
+**Buy market total order / sell market total order**
+
+User can set only quantity of quote currency. It's a buy/sell market order for a certain amount. 
+
+Example: user sets quantity 100 on the pair BTC/USD. It means he wants to buy BTC for the amount of 100 USD.
+
+
+
