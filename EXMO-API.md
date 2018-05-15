@@ -122,4 +122,44 @@ User can set only quantity of quote currency. It's a buy/sell market order for a
 Example: user sets quantity 100 on the pair BTC/USD. It means he wants to buy BTC for the amount of 100 USD.
 
 
+### Private API request example
 
+```python
+import requests
+import hashlib
+import hmac
+import time
+import urllib
+
+api_key='K-358647c955481c4d7bb9880d28ba3e3bd3b464fc'
+api_secret='S-7565b0328f8aee2a77a798c01311fc2c781696e9'
+
+nonce = int(round(time.time() * 1000))
+
+params = {}
+params['nonce'] = nonce
+params['pair'] = 'BTC_USD'
+params['quantity'] = 5
+params['price'] = 5
+params['type'] = 'sell'
+params = urllib.parse.urlencode(params)
+
+api_secret = bytes(api_secret, encoding='utf-8')
+
+H = hmac.new(key = api_secret, digestmod = hashlib.sha512)
+H.update(params.encode('utf-8'))
+sign = H.hexdigest()
+
+headers = {
+    "Content-type": "application/x-www-form-urlencoded",
+    "key": api_key,
+    "Sign": sign
+}
+
+endpoint = "https://api.exmo.com"
+req = "/v1/order_create"
+
+r = requests.post(endpoint + req, data=params, headers=headers)
+
+print(r.text)
+```
