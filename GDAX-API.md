@@ -93,7 +93,7 @@ Response:
 
 ### Fees
 
-### Matching and Execution
+### Trading Rules
 
 Trading rules: https://support.gdax.com/customer/portal/articles/2725970-trading-rules
 
@@ -152,3 +152,13 @@ Trading rules: https://support.gdax.com/customer/portal/articles/2725970-trading
 1.45 - **Updating Order Minimums and Maximums**
 
 GDAX will periodically update these Order Minimums and Order Maximums to reflect the current state of our marketplace and the notional value of the assets.  We will provide Traders with 7 days notice via status.gdax.com prior to altering these values.
+
+***
+
+2.3 All Traders have equal access to the GDAX API and Web Interface. Coinbase does not provide prioritized access to any Trader.
+
+2.4 GDAX Market Operations has the authority to take any action deemed appropriate to preserve market integrity. Such actions include, but are not limited to, the halting of trading, modifying risk-mitigating parameters, restricting Trader access to GDAX, restricting order types to post-only or limit only, canceling orders resting in the order book, or any other actions deemed to be in the best interest of the Exchange.
+
+***
+
+2.11 If two Orders of different quantities would result in self-execution, the smaller Order is canceled and the larger order is decremented by an amount equivalent to the smaller quantity. The remainder of the larger order remains Open.
