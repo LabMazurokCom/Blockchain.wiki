@@ -153,3 +153,8 @@ _For all pairs on Bitfinex it is used 5 significant digits._
 
 
 _The minimum order sizes for each trading pair is periodically adjusted to maintain order sizes that are reasonably proportioned to their values. The ultimate goal is to keep the minimum order size between 10-25 USD equivalent value while limiting the changes to the minimum order sizes to useful incremental values._
+
+
+### Private API requests
+
+New accounts must achieve an initial account equity of 10,000 USD to access platform features.
