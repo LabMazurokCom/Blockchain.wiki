@@ -162,3 +162,8 @@ GDAX will periodically update these Order Minimums and Order Maximums to reflect
 ***
 
 2.11 If two Orders of different quantities would result in self-execution, the smaller Order is canceled and the larger order is decremented by an amount equivalent to the smaller quantity. The remainder of the larger order remains Open.
+
+
+### Private API requests
+
+ID verification is required
