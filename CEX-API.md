@@ -83,7 +83,44 @@ Market order (instant order) involves buying or selling cryptocurrency immediate
 Currency limits: https://cex.io/api/currency_limits
 
 
+### Private API request example
 
+```python
+import requests
+import hashlib
+import hmac
+import time
+
+id='up120100961'
+api_key='API_KEY'
+api_secret=b'API_SECRET'
+
+nonce = int(round(time.time() * 1000))
+
+params = str(nonce) + id + api_key
+
+params = bytes(params, encoding='utf-8')
+
+H = hmac.new(api_secret, params, digestmod = hashlib.sha256)
+sign = H.hexdigest().upper()
+
+print(sign)
+print(' ' + sign[1:-1] + ' ')
+print(len(sign[1:-1]))
+
+body = {
+    "key": api_key,
+    "signature": sign,
+    "nonce": str(nonce)
+}
+
+endpoint = "https://cex.io/api/"
+req = "balance/"
+
+r = requests.post(endpoint + req, data=body)
+
+print(r.text)
+```
 
 
 
