@@ -91,7 +91,7 @@ import hashlib
 import hmac
 import time
 
-id='up120100961'
+id='ID'
 api_key='API_KEY'
 api_secret=b'API_SECRET'
 
