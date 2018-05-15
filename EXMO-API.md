@@ -131,8 +131,8 @@ import hmac
 import time
 import urllib
 
-api_key='K-358647c955481c4d7bb9880d28ba3e3bd3b464fc'
-api_secret='S-7565b0328f8aee2a77a798c01311fc2c781696e9'
+api_key='API_KEY'
+api_secret='API_SECRET'
 
 nonce = int(round(time.time() * 1000))
 
