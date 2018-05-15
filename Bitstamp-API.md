@@ -94,3 +94,8 @@ An instant order is an order type, which executes immediately under the current 
 Minimal amount - $5.00
 
 Maximal price - must not exceed 20% of current market price
+
+
+### Private API requests
+
+ID verification is required
