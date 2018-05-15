@@ -132,3 +132,43 @@ Response:
 fees = fee schedule array in [volume, percent fee] tuples
 
 fees_maker = maker fee schedule array in [volume, percent fee] tuples (if on maker/taker)
+
+
+### Private API request example
+
+```python
+import requests
+import hashlib
+import hmac
+import time
+import urllib
+import base64
+
+api_key='API_KEY'
+api_secret='API_SECRET'
+
+
+nonce = int(1000 * time.time())
+
+endpoint = "https://api.kraken.com"
+req = "/0/private/Balance"
+
+data = {}
+data['nonce'] = nonce
+
+url = endpoint + req
+postdata = urllib.parse.urlencode(data)
+encoded = (str(data['nonce']) + postdata).encode()
+msg = req.encode() + hashlib.sha256(encoded).digest()
+H = hmac.new(base64.b64decode(api_secret), msg, hashlib.sha512)
+sign = (base64.b64encode(H.digest())).decode()
+
+headers = {
+    'API-key': api_key,
+    'API-sign': sign
+}
+
+r = requests.post(url, data=data, headers=headers)
+
+print(r.text)
+```
