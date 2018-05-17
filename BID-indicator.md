@@ -1,6 +1,6 @@
 Гипотеза заключается в том, что "резкое" увеличение ASK-цены приводит к увеличению BID-цены. Другими словами, в такой ситуации BID подтягивается к ASK'у, а не наоборот.
 
-Файл для тестирования индикатора с различными начальными условиями можно скачать [здесь](https://https://github.com/LabMazurokCom/Blockchain/blob/master/Forecasting/BID%20indicator/BID_indicator-trading.ipynb).
+Файл для тестирования индикатора с различными начальными условиями можно скачать [здесь](https://github.com/LabMazurokCom/Blockchain/blob/master/Forecasting/BID%20indicator/BID_indicator-trading.ipynb).
 Изменяемые параметры:
 1) Биржа;
 2) Временной интервал (например, 20 сек);
