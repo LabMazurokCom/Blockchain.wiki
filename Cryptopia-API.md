@@ -91,6 +91,11 @@ Response
 User can set price and amount. Such order may be partially executed. Similar to limit orders at other exchanges.
 
 
+### Currency limits
+
+https://www.cryptopia.co.nz/api/GetCurrencies
+
+
 ### API request example
 
 ```python
