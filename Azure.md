@@ -32,4 +32,10 @@ You can find public_ip_address on portal.azure.com: Monitoring Panel --> myVMPub
 
 https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
 
-8)
+8) Test that Mongo installed correctly:
+
+```sudo service mongod start```
+
+```cat /var/log/mongodb/mongod.log```
+
+The last line of output should be I NETWORK [initandlisten] waiting for connections on port 27017
