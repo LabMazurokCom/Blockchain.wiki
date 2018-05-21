@@ -27,3 +27,9 @@ You will probably need to open web-browser and enter some code there. Follow the
 ```ssh USER_NAME@PUBLIC_IP_ADDRESS```
 
 You can find public_ip_address on portal.azure.com: Monitoring Panel --> myVMPublicIP --> IP-address
+
+7) Follow these instructions to install MongoDB:
+
+https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
+
+8)
