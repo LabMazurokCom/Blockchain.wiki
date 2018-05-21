@@ -21,3 +21,9 @@ You will probably need to open web-browser and enter some code there. Follow the
 5) Create simple Ubuntu virtual machine with smth like this:
 
 ```az vm create --resource-group myGroup --name myVM --image UbuntuLTS --admin-username lab --generate-ssh-keys```
+
+6) SSH to your VM
+
+```ssh USER_NAME@PUBLIC_IP_ADDRESS```
+
+You can find public_ip_address on portal.azure.com: Monitoring Panel --> myVMPublicIP --> IP-address
