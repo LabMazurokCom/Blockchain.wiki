@@ -13,3 +13,16 @@ You will probably need to enter your password. Follow the instructions from term
 ```az login```
 
 You will probably need to open web-browser and enter some code there. Follow the instructions from terminal.
+
+4) Create Resource Group (a logical container within which Azure resources are deployed):
+
+```az group create --name MyGroup --location eastus```
+
+5) Create simple Ubuntu virtual machine with smth like this:
+
+```az vm create \
+  --resource-group myGroup \
+  --name myVM \
+  --image UbuntuLTS \
+  --admin-username lab \
+  --generate-ssh-keys```
