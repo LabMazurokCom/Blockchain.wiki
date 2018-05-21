@@ -9,4 +9,4 @@
 2. Используем "кран" для пополнения счета в тестовом режиме.
 3. Создаем токен, например, [по шаблону](http://thetokenfactory.com/) или на [Remix](https://remix.ethereum.org/#version=soljson-v0.4.13+commit.fb4cb1a.js&optimize=false).
 
-[ERC-20 Token Standard](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-20.md).
+[ERC-20 Token Standard](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-20.md)
