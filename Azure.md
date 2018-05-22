@@ -51,8 +51,12 @@ The last line of output should be I NETWORK [initandlisten] waiting for connecti
 
 Username **must be globally unique**, means it has to be different even from your own existing username on Azure.
 
-12) To create App service Plan type the following:
+12) To create App service plan type the following:
 
 ```az appservice plan create --name myAppServicePlan --resource-group myResourceGroup --sku FREE```
 
 Use existing name for resource group.
+
+13) To create webapp type:
+
+```az webapp create --resource-group myResourceGroup --plan myAppServicePlan --name <app_name> --runtime "python|3.4" --deployment-local-git```
