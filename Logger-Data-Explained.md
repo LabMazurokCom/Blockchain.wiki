@@ -8,6 +8,13 @@ Add &print=pretty at the end to obtain human-readable response:
 
 https://arbitrage-logger.firebaseio.com/log_btc_usd.json?orderBy=%22$key%22&limitToLast=1&print=pretty
 
+New:
+    https://arb-log.firebaseio.com/log_btc_usd.json?orderBy=%22$key%22&limitToLast=1
+    https://arb-log.firebaseio.com/log_eth_usd.json?orderBy=%22$key%22&limitToLast=1
+    https://arb-log.firebaseio.com/log_xrp_usd.json?orderBy=%22$key%22&limitToLast=1
+
+
+
 ### Example ###
 
 ```javascript
