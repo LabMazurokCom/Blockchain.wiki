@@ -44,3 +44,15 @@ The last line of output should be I NETWORK [initandlisten] waiting for connecti
 9) To open port 27017 you need to switch to Net security group on Azure and add new rule to list of inbound traffic rules. Set input port as 27017 and save. 
 
 10) On your VM open file /etc/mongod.conf . Find line 'bindIp' and set 0.0.0.0 instead of 127.0.0.1 . Then find line 'Security', uncomment it and set property ```authorization: 'enabled'```.
+
+11) To deploy apps you need to create new user at first. 
+
+```az webapp deployment user set --user-name <username> --password <password>```
+
+Username **must be globally unique**, means it has to be different even from your own existing username on Azure.
+
+12) To create App service Plan type the following:
+
+```az appservice plan create --name myAppServicePlan --resource-group myResourceGroup --sku FREE```
+
+Use existing name for resource group.
