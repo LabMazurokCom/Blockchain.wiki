@@ -13,6 +13,8 @@ New:
     https://arb-log.firebaseio.com/log_eth_usd.json?orderBy=%22$key%22&limitToLast=1
     https://arb-log.firebaseio.com/log_xrp_usd.json?orderBy=%22$key%22&limitToLast=1
 
+Old style: http://lab.mazurok.com/php/rates.php
+
 
 
 ### Example ###
