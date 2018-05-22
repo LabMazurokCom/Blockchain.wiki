@@ -40,3 +40,7 @@ https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
 ```cat /var/log/mongodb/mongod.log```
 
 The last line of output should be I NETWORK [initandlisten] waiting for connections on port 27017
+
+9) To open port 27017 you need to switch to Net security group on Azure and add new rule to list of inbound traffic rules. Set input port as 27017 and save. 
+
+10) On your VM open file /etc/mongod.conf . Find line 'bindIp' and set 0.0.0.0 instead of 127.0.0.1 . Then find line 'Security', uncomment it and set property ```authorization: 'enabled'```.
