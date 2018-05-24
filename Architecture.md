@@ -4,4 +4,7 @@
 
 * Check if orders are correct after finishing matching. If order is not correct, ignore it.
 
-*
+* How to re-count amount and profit depending on non-correct orders?
+
+* What to write into database - all the pairs, pair with maximal profit?
+
