@@ -8,3 +8,5 @@
 
 * What to write into database - all the pairs, pair with maximal profit?
 
+* Fees and available balance ?!
+
