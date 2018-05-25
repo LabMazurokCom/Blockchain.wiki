@@ -73,7 +73,7 @@ On the **App Service**'s page after choosing your app, scroll down to the **Deve
 
 16) On the page **Extensions** open newly installed python version and copy path to **python.exe**.
 
-17) Development Tools -> Advanced Tools -> Go. Now you see diagnostic console. Find folder with your app, something like D:\home\site\wwwroot, open file **web.config** and insert this
+17) Development Tools -> Advanced Tools -> Go -> Debug console -> cmd. Now you see diagnostic console. Find folder with your app, something like D:\home\site\wwwroot, open file **web.config** and insert this
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
@@ -97,4 +97,8 @@ WSGI_HANDLER is an app in the same folder with name like **hostingstart-python**
 
 18) Add empty file with name **.skipPythonDeployment** to folder D:\home\site\wwwroot or where is you app.
 
-19) Good luck!
+19) If your app has some requirements, execute this
+
+```D:\home\python364x64\python.exe -m pip install --upgrade -r requirements.txt```
+
+20) Redeploy and restart your app. Good luck!
