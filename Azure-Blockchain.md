@@ -1,4 +1,8 @@
+Azure Blockchain Workbench Documentation: https://docs.microsoft.com/en-us/azure/blockchain-workbench/
+
 Application link: https://blch-g2br.azurewebsites.net/
+
+Our Blockchain (for editing): https://portal.azure.com/#@leonchikukr.onmicrosoft.com/dashboard/private/37a1375f-d149-4649-adc6-4502da42a014
 
 How to configure user: https://docs.microsoft.com/en-us/intune/get-started-users
 
