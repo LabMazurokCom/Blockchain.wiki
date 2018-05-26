@@ -5,6 +5,7 @@ Microsoft Virtual Academy - Blockchain as a Service: https://mva.microsoft.com/e
 Application link: https://blch-g2br.azurewebsites.net/
 
 login: user@leonchikukr.onmicrosoft.com
+
 pass: LAB-mazurok-48
 
 Our Blockchain (for editing): https://portal.azure.com/#@leonchikukr.onmicrosoft.com/dashboard/private/37a1375f-d149-4649-adc6-4502da42a014
