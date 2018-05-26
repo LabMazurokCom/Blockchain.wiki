@@ -16,6 +16,15 @@ async-timeout>=2.0
 pyrebase
 ```
 
+And one more example:
+
+```
+aiohttp
+async-timeout
+Flask
+pymongo
+```
+
 ***
 
 The following steps are mainly taken from here: https://www.jamessturtevant.com/posts/Deploying-Python-Website-To-Azure-Web-with-Docker/#create-and-configure-your-azure-web-app
@@ -45,3 +54,12 @@ CMD ["python", "/code/app.py"]
 ```
 
 This Dockerfile uses the official Python Base image. The Dockerfile then creates a folder **_code_** and copies all the files from the current directory into the docker image. Next, it runs **_pip_** which installs all the library dependencies from the requirements.txt file. It opens the port 5000 and finally runs the command that launches the app. This example supposes that one needs to run **_app.py_** file to start your app and that app requires port 5000 to be opened (for example this port is required to run Flask).
+
+4) Build Docker image
+
+o get your app ready for Deployment on Azure you need to build your docker image from your dockerfile. Run the following from your command prompt in the folder where you created your Dockerfile:
+
+```
+docker build -f Dockerfile -t myappname:latest .
+```
+
