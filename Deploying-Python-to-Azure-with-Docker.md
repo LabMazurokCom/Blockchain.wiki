@@ -1,4 +1,6 @@
-1) You are supposed to have Docker installed on your machine.
+1) ### Install Docker
+
+You are supposed to have Docker installed on your machine.
 
 Read about technical requirements and installation steps here:
 
@@ -10,7 +12,9 @@ https://store.docker.com/editions/community/docker-ce-desktop-mac
 
 ***
 
-2) There must be requirements.txt file in the root directory of your app. This file should contain full list of non-stdlib packages required to run your app. You can specify minimum or exact version of any package if you need. Here's an example:
+2) ### Add requirements.txt
+
+There must be requirements.txt file in the root directory of your app. This file should contain full list of non-stdlib packages required to run your app. You can specify minimum or exact version of any package if you need. Here's an example:
 
 ```
 aiohttp==3.1.3
@@ -33,7 +37,7 @@ The following steps are mainly taken from here: https://www.jamessturtevant.com/
 
 ***
 
-3) Create Dockerfile
+3) ### Create Dockerfile
 
 In the root directory of your Python App create a file called Dockerfile (without any file extensions).
 
@@ -59,7 +63,7 @@ This Dockerfile uses the official Python Base image. The Dockerfile then creates
 
 ***
 
-4) Build Docker image
+4) ### Build Docker image
 
 o get your app ready for Deployment on Azure you need to build your docker image from your dockerfile. Run the following from your command prompt in the folder where you created your Dockerfile:
 
@@ -75,7 +79,7 @@ docker run -p 5000:5000 --rm myappname
 
 ***
 
-5) Publish Docker image
+5) ### Publish Docker image
 
 Here's how you can publish your image on public Docker Hub.
 
@@ -119,3 +123,17 @@ docker tag ea093dd6f92c johndoe/logger
 docker login
 docker push johndoe/logger
 ```
+
+***
+
+6) ### Deploy App to Azure
+
+On Azure Portal click "Create a resource". Then in search field print "Web App for Containers" and click "Create".
+
+Add app name, choose subscription plan, resource group and app service plan. 
+
+Click "Configure Container" and choose (for example described above):
+* Image source: Docker Hub
+* Repository Access: Public
+* Image and optional tag: johndoe/logger
+
