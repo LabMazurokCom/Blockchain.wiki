@@ -44,20 +44,13 @@ Python application needs a couple of files which specify its dependencies and th
 
 ***
 
-List all the necessary Python packages in requirements.txt file. You can optionally specify the exact or minimal package version. Here's an example:
+There must be requirements.txt file in the root directory of your app. This file should contain full list of non-stdlib packages required to run your app. You can specify minimum or exact version of any package if you need. Here's an example:
+
 ```
 aiohttp==3.1.3
 async-timeout>=2.0
 pyrebase
 ```
-
-One way to automate the creation of this file is to run
-
-```
-pip freeze > requirements.txt
-```
-
-from command line. But it's definitely not the best option since it will mention ALL the modules installed. 
 
 ***
 
