@@ -44,7 +44,7 @@ Python application needs a couple of files which specify its dependencies and th
 
 ***
 
-List all the necessary Python modules in requirements.txt file. You can optionally specify the exact or minimal module version. Here's an example:
+List all the necessary Python packages in requirements.txt file. You can optionally specify the exact or minimal package version. Here's an example:
 ```
 aiohttp==3.1.3
 async-timeout>=2.0
