@@ -139,6 +139,8 @@ Click "Configure Container" and choose (for example described above):
 
 Click "OK" and then "Create".
 
+***
+
 7) ### Open necessary ports on Azure
 
 On Azure Portal main page click "All Resources", select your app and click on "Application Settings". In Applications settings click "+ Add new setting" with the following parameters:
