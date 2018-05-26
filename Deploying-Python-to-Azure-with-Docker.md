@@ -128,7 +128,7 @@ docker push johndoe/logger
 
 6) ### Deploy App to Azure
 
-On Azure Portal click "Create a resource". Then in search field print "Web App for Containers" and click "Create".
+On Azure Portal main page click "Create a resource". Then in search field print "Web App for Containers" and click "Create".
 
 Add app name, choose subscription plan, resource group and app service plan. 
 
@@ -137,3 +137,12 @@ Click "Configure Container" and choose (for example described above):
 * Repository Access: Public
 * Image and optional tag: johndoe/logger
 
+Click "OK" and then "Create".
+
+7) ### Open necessary ports on Azure
+
+On Azure Portal main page click "All Resources", select your app and click on "Application Settings". In Applications settings click "+ Add new setting" with the following parameters:
+* name: PORT
+* value: 5000
+
+Click "Save" (in the top of the page).
