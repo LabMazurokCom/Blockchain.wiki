@@ -18,7 +18,7 @@ Admin must create the 1st (genesis) block to start a blockchain!
 
 * How to add domain name: https://support.office.com/en-us/article/create-dns-records-for-azure-dns-zones-fbcef2d7-ebaf-40d0-ba1f-cdaeff9f50ef
 
-One doesn't do it for a guest accounts.
+One doesn't do it for a guest account.
 
 * Blockchain application sample: https://github.com/Azure-Samples/blockchain/tree/master/blockchain-workbench/application-and-smart-contract-samples/hello-blockchain
 
