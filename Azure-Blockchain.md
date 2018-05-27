@@ -2,7 +2,7 @@
 
 * Microsoft Virtual Academy - Blockchain as a Service: https://mva.microsoft.com/en-us/training-courses/microsoft-blockchain-as-a-service-17104?l=aZrQbG3SD_3206218965
 
-* Application link: https://blch-g2br.azurewebsites.net/
+* Our Application link (for testing): https://blch-g2br.azurewebsites.net/
 
 login: user@leonchikukr.onmicrosoft.com
 
