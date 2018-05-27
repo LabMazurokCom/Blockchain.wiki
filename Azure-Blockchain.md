@@ -4,11 +4,25 @@
 
 * Our Application link (for testing): https://blch-g2br.azurewebsites.net/
 
+User's account:
+
 login: user@leonchikukr.onmicrosoft.com
 
 pass: LAB-mazurok-48
 
+Admin's account:
+
+login: admin@leonchikukr.onmicrosoft.com
+   
+password: upon request 
+
 * Our Blockchain (for editing): https://portal.azure.com/#@leonchikukr.onmicrosoft.com/dashboard/private/37a1375f-d149-4649-adc6-4502da42a014
+
+Global admin's account:
+
+login: leonchik@ukr.net 
+
+password: upon request 
 
 * How to configure user: https://docs.microsoft.com/en-us/intune/get-started-users
 
