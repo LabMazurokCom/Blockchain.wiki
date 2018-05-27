@@ -20,6 +20,6 @@ Admin must create the 1st (genesis) block to start a blockchain!
 
 One doesn't do it for a guest account.
 
-* Blockchain application sample: https://github.com/Azure-Samples/blockchain/tree/master/blockchain-workbench/application-and-smart-contract-samples/hello-blockchain
+* Blockchain application sample "Hello Blockchain": https://github.com/Azure-Samples/blockchain/tree/master/blockchain-workbench/application-and-smart-contract-samples/hello-blockchain
 
 * Applications and Smart Contract Samples: https://github.com/Azure-Samples/blockchain/blob/master/blockchain-workbench/application-and-smart-contract-samples/readme.md
