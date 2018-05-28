@@ -38,10 +38,13 @@ Examples:
 |https://logger-mongo.azurewebsites.net/?pair=btc_u|{"error": "Not supported currency pair"}|400|
 
 If the request is correct but the server wasn't able to fetch data from database then response
+
 ```javascript
 {"error": "Some problems with database occurred"}
-with status 500 will be sent.
 ```
+
+with status 500 will be sent.
+
 
 ### Response for correct request example ###
 
