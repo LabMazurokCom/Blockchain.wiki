@@ -9,6 +9,6 @@ Research:
 
 Development:
 
-* [https://github.com/LabMazurokCom/Blockchain/wiki/Visual-indicator-of-price-rates-using-canvas]
+* [Visual indicator of price rates using canvas](https://github.com/LabMazurokCom/Blockchain/wiki/Visual-indicator-of-price-rates-using-canvas)
 * [Architecture of trading bot](https://github.com/LabMazurokCom/Blockchain/wiki/Architecture-of-trading-bot)
 * [Logger Details](https://github.com/LabMazurokCom/Blockchain/wiki/Logger-Details)
