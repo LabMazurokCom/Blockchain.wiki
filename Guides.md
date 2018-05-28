@@ -1,0 +1,16 @@
+How to work with some cloud services:
+
+* [Deploying Python on Heroku](https://github.com/LabMazurokCom/Blockchain/wiki/Deploying-Python-on-Heroku)
+* [Deploying Python to Azure with Docker](https://github.com/LabMazurokCom/Blockchain/wiki/Deploying-Python-to-Azure-with-Docker)
+* [Using Firebase with Python via Pyrebase](https://github.com/LabMazurokCom/Blockchain/wiki/Using-Firebase-with-Python-via-Pyrebase)
+* [Deploying PHP on Heroku](https://github.com/LabMazurokCom/Blockchain/wiki/Deploying-PHP-on-Heroku)
+* [Azure](https://github.com/LabMazurokCom/Blockchain/wiki/Azure)(starting to work with Azure and deploying Python app there, PROBABLY NOT WORKING)
+
+Blockchain topics:
+
+* [Ethereum tokens](https://github.com/LabMazurokCom/Blockchain/wiki/Ethereum-tokens)
+
+
+Other topics:
+
+* [Working with SSH](https://github.com/LabMazurokCom/Blockchain/wiki/Working-with-SSH)
