@@ -13,8 +13,8 @@ We currently monitor the following pairs:
 * eth_usd
 * xrp_usd
 
-Our API supports one type of GET requests with two parameters:
-* pair 
+Our API processes GET requests with two parameters:
+* pair
 * top (how many latest orders to return)
 
 *pair* is mandatory parameter and it must be equal to one of the pairs mentioned above.
