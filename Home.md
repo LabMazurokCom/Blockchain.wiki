@@ -10,9 +10,9 @@ Here are some guides on how to make your applications up and running:
 
 [Guides](https://github.com/LabMazurokCom/Blockchain/wiki/GUIDES)
 
-We currently have logger app running on Microsoft Azure cloud service. It investigates arbitrage possibilities for several currency pairs and several exchanges and writes the data to MongoDB. We also maintain a simple REST API which allows to get the latest logging entries. Here's the description of this API:
+We currently have logger app running on Microsoft Azure cloud service. It investigates arbitrage possibilities for several currency pairs and several exchanges and writes the data to MongoDB. We also maintain a simple REST API which allows to get the latest logging entries. Here's the description of it:
 
-*OUR API*
+[Logger Explained](https://github.com/LabMazurokCom/Blockchain/wiki/Logger-Explained)
 
 R&D issues are described here:
 
