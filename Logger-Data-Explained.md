@@ -25,7 +25,7 @@ The base url is https://logger-mongo.azurewebsites.net/
 
 Request returns an array of *top* last entries in order of decreasing timestamps (so the first element of this array is the latest entry).
 
-Examples:
+### Request examples ###
 
 |Wrong request|Response|Status|
 |--|--|--|
