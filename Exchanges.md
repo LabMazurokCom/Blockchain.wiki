@@ -1,0 +1,16 @@
+Each currently monitored exchange has its own page with description of API methods that we need. API limits and fees are also mentioned for some exchanges.
+
+[Binance](https://github.com/LabMazurokCom/Blockchain/wiki/Binance-API)
+[Bitfinex](https://github.com/LabMazurokCom/Blockchain/wiki/Bitfinex-API)
+[Bitstamp](https://github.com/LabMazurokCom/Blockchain/wiki/Bitstamp-API)
+[Bittrex](https://github.com/LabMazurokCom/Blockchain/wiki/Bittrex-API)
+[Cex.io](https://github.com/LabMazurokCom/Blockchain/wiki/CEX-API)
+[Cryptopia](https://github.com/LabMazurokCom/Blockchain/wiki/Cryptopia-API)
+[EXMO](https://github.com/LabMazurokCom/Blockchain/wiki/EXMO-API)
+[GDAX](https://github.com/LabMazurokCom/Blockchain/wiki/GDAX-API)
+[Kraken](https://github.com/LabMazurokCom/Blockchain/wiki/Kraken-API)
+[KuCoin](https://github.com/LabMazurokCom/Blockchain/wiki/KuCoin-API)
+[Poloniex](https://github.com/LabMazurokCom/Blockchain/wiki/Poloniex-API)
+
+Here's the list of exchanges that we ever considered and which we consider now:
+[Exchanges to look at](https://github.com/LabMazurokCom/Blockchain/wiki/Exchanges-to-look-at)
