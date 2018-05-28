@@ -13,4 +13,5 @@ Each currently monitored exchange has its own page with description of API metho
 * [Poloniex](https://github.com/LabMazurokCom/Blockchain/wiki/Poloniex-API)
 
 Here's the list of exchanges that we ever considered and which we consider now:
+
 [Exchanges to look at](https://github.com/LabMazurokCom/Blockchain/wiki/Exchanges-to-look-at)
