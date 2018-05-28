@@ -1,4 +1,4 @@
-Welcome to the Blockchain wiki!
+Welcome to our wiki!
 
 Our website: http://lab.mazurok.com/
 
