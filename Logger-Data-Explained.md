@@ -46,7 +46,7 @@ If the request is correct but the server wasn't able to fetch data from database
 with status 500 will be sent.
 
 
-### Response to correct request example ###
+###Example of response to correct request ###
 
 ```javascript
 [{
