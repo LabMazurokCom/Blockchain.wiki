@@ -9,8 +9,10 @@ How to work with some cloud services:
 Blockchain topics:
 
 * [Ethereum tokens](https://github.com/LabMazurokCom/Blockchain/wiki/Ethereum-tokens)
+* [Azure Blockchain](https://github.com/LabMazurokCom/Blockchain/wiki/Azure-Blockchain)
 
 
 Other topics:
 
 * [Working with SSH](https://github.com/LabMazurokCom/Blockchain/wiki/Working-with-SSH)
+* [Adding Plotly to website](https://github.com/LabMazurokCom/Blockchain/wiki/Adding-Plotly-to-website)
