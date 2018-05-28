@@ -97,7 +97,7 @@ with status 500 will be sent.
 }]
 ```
 
-### Fields ###
+### Response Fields ###
 
 Field | Description
 --- | ---
