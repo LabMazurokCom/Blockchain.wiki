@@ -19,7 +19,7 @@ Our API processes GET requests with two parameters:
 
 *pair* is a mandatory parameter and it must be equal to one of the pairs mentioned above.
 
-*top* is optional parameter and it must be an integer between 0 and 100. If this parameter is omitted then one latest entry will be returned. If *top* is 0 or is greater then the total number of entries in the database then all entries will be returned. You should better not use 0 unless you're 100% sure what you do.
+*top* is optional parameter and it must be an integer between 0 and 100. If this parameter is omitted then one latest entry will be returned. If *top* is 0 or is greater than the total number of entries in the database then all entries will be returned. You should better not use 0 unless you're 100% sure what you do.
 
 The base url is https://logger-mongo.azurewebsites.net/
 
