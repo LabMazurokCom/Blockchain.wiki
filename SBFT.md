@@ -1,20 +1,28 @@
 ## Simplified Byzantine Fault Tolerance (SBFT)
 
-###  Quick overview of SBFT
-
 SBFT is a permissioned voting based consensus.
+
+###  Quick overview
 
 In this algorithm, the block's validator is a known entity. It could be a regulator in a business network for example. This validator creates and proposes a new block of transactions. In a SBFT consensus, a certain number of nodes must accept the block, depending on the number of faulty nodes.
 
-In such a system, 2f+1 nodes at minimum must accept the new block in a business network, where f is the number of faulty nodes.
-
-For example, let's take a system with 30 participants. There are 5 faulty nodes in the network. For the new block to be validated, 11 (=2x5+1) nodes must accept the block. If the number of faulty nodes goes up to 10, 21 (=2x10+1) nodes must agree on the new block.
-
-Faulty in this sense could be malicious or non functioning nodes.
+In such a system, (2N+1) nodes at minimum must accept the new block in a business network, where N is the number of faulty nodes. Faulty in this sense could be malicious or non functioning nodes.
 
 **Pros:** Faster than Proof of Work, better scalability.
 
 **Cons:** Tendency to centralization. One validator proposes the next block.
+
+### Features
+
+SBFT can execute a workload of real-world EVM contracts at a rate of over 70 transactions per second while being replicated by over 200 replicas and able to withstand up to f=64 malicious replicas. In a experiment, SBFT can execute real-world EVM transactions at over 50 transactions per second while being replicated by over 100 replicas and able to withstand up to f=32 malicious replicas.
+
+### Methods
+
+* _**Using a collector to reduce all-to-all communication.**_ Instead of sending to everyone, each replica sends to the collector and the collector broadcasts to everyone. SBFT also uses a round-robin revolving collector to reduce the load
+and also uses c + 1 collectors (instead of one) to improve fault tolerance and handle c slow or faulty collectors.
+
+* _**Using threshold signatures to reduce client communication from O(n) to O(1).**_
+
 
 ### References
 
