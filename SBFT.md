@@ -4,6 +4,8 @@ SBFT is a permissioned voting based consensus.
 
 ###  Quick overview
 
+SBFT leverages techniques from many of the best previous practical algorithms. This is a practical algorithm that has linear complexity in the common mode and requires just one message for client acknowledgment.
+
 In this algorithm, the block's validator is a known entity. It could be a regulator in a business network for example. This validator creates and proposes a new block of transactions. In a SBFT consensus, a certain number of nodes must accept the block, depending on the number of faulty nodes.
 
 In such a system, (2f+1) nodes at minimum must accept the new block in a business network, where f is the number of faulty nodes. Faulty in this sense could be malicious or non functioning nodes.
@@ -11,12 +13,21 @@ In such a system, (2f+1) nodes at minimum must accept the new block in a busines
 **Pros:** Faster than Proof of Work, better scalability.
 
 **Cons:** Tendency to centralization. One validator proposes the next block.
+On the other hand, in a 2018 study concludes that for both Bitcoin and Ethereum the top <20 mining coalitions control over 90% of the mining power.
 
 ### System Model
 
-We assume _a standard asynchronous_ BFT system model where an adversary can control up to f Byzantine nodes and can delay any message in the network by any finite amount. We say that the system is in _the synchronous mode_, when the adversary can control up to f Byzantine nodes, but messages between any two non-faulty nodes have a bounded delay. Finally we say that the system is in _the common mode_, when the adversary can control up to c ≤ f nodes that can only crash or act slow, and messages between any two non-faulty nodes have a bounded delay.
+We assume _a standard asynchronous_ BFT system model where an adversary can control up to f Byzantine nodes and can delay any message in the network by any finite amount. We say that the system is in _the synchronous mode_, when the adversary can control up to f Byzantine nodes, but messages between any two non-faulty nodes have a bounded delay. Finally we say that the system is in _the common mode_, when the adversary can control up to c (c ≤ f provides better properties) nodes that can only crash or act slow, and messages between any two non-faulty nodes have a bounded delay.
 
 ### Features
+
+For n = 3f + 2c + 1 replicas SBFT obtains the following properties:
+
+* _Safety_ in the asynchronous mode. This means that any two replicas that execute a decision block for a given sequence number, execute the same decision block.
+
+* _Liveness_ in the synchronous mode. This means that client requests return a response.
+
+* _Linearity_ in the common mode. This means that in an abstract model where we assume the number of operations in a block is n and we assume the number of clients is also n, then the amortized cost to commit an operation is a constant number of constant size messages.
 
 ### Evaluating SBFT’s scalability
 
