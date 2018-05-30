@@ -21,8 +21,11 @@ SBFT can execute a workload of real-world EVM contracts at a rate of over 70 tra
 * _**Using a collector to reduce all-to-all communication.**_ Instead of sending to everyone, each replica sends to the collector and the collector broadcasts to everyone. SBFT also uses a round-robin revolving collector to reduce the load
 and also uses c + 1 collectors (instead of one) to improve fault tolerance and handle c slow or faulty collectors.
 
-* _**Using threshold signatures to reduce client communication from O(n) to O(1).**_
+* _**Using threshold signatures to reduce client communication from O(n) to O(1).**_ SBFT reduces the per-client linear cost to just one message cost by adding a phase that uses a single collector to aggregate the threshold signatures and send each client a single message carrying one signature. Just like public blockchains (Bitcoin and Ethereum) SBFT uses a Merkle tree to efficiently authenticate information that is read from just one replica.
 
+* _**Exploiting optimism with a correct view change protocol.**_ 
+
+* _**SBFT takes advantage of modern cryptographic advances.**_ 
 
 ### References
 
