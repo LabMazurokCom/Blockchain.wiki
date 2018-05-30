@@ -23,9 +23,9 @@ and also uses c + 1 collectors (instead of one) to improve fault tolerance and h
 
 * _**Using threshold signatures to reduce client communication from O(n) to O(1).**_ SBFT reduces the per-client linear cost to just one message cost by adding a phase that uses a single collector to aggregate the threshold signatures and send each client a single message carrying one signature. Just like public blockchains (Bitcoin and Ethereum) SBFT uses a Merkle tree to efficiently authenticate information that is read from just one replica.
 
-* _**Exploiting optimism with a correct view change protocol.**_ 
+* _**Exploiting optimism with a correct view change protocol.**_ SBFT allows for a faster agreement path in optimistic executions: where all replicas are non-faulty and synchronous. And one allows the fast track to tolerate up to a small number c (parameter) of crashed or straggler nodes out of n=3f+2c+1 replicas.
 
-* _**SBFT takes advantage of modern cryptographic advances.**_ 
+* _**SBFT takes advantage of modern cryptographic advances.**_ SBFT uses Boneh–Lynn–Shacham (BLS) signatures with security that is comparable to 2048-bit RSA signatures but are just 33 bytes long.
 
 ### References
 
