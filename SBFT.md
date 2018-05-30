@@ -6,7 +6,7 @@ SBFT is a permissioned voting based consensus.
 
 In this algorithm, the block's validator is a known entity. It could be a regulator in a business network for example. This validator creates and proposes a new block of transactions. In a SBFT consensus, a certain number of nodes must accept the block, depending on the number of faulty nodes.
 
-In such a system, (2N+1) nodes at minimum must accept the new block in a business network, where N is the number of faulty nodes. Faulty in this sense could be malicious or non functioning nodes.
+In such a system, (2f+1) nodes at minimum must accept the new block in a business network, where f is the number of faulty nodes. Faulty in this sense could be malicious or non functioning nodes.
 
 **Pros:** Faster than Proof of Work, better scalability.
 
@@ -19,11 +19,11 @@ SBFT can execute a workload of real-world EVM contracts at a rate of over 70 tra
 ### Methods
 
 * _**Using a collector to reduce all-to-all communication.**_ Instead of sending to everyone, each replica sends to the collector and the collector broadcasts to everyone. SBFT also uses a round-robin revolving collector to reduce the load
-and also uses c + 1 collectors (instead of one) to improve fault tolerance and handle c slow or faulty collectors.
+and also uses (k+1) collectors (instead of one) to improve fault tolerance and handle c slow or faulty collectors.
 
 * _**Using threshold signatures to reduce client communication from O(n) to O(1).**_ SBFT reduces the per-client linear cost to just one message cost by adding a phase that uses a single collector to aggregate the threshold signatures and send each client a single message carrying one signature. Just like public blockchains (Bitcoin and Ethereum) SBFT uses a Merkle tree to efficiently authenticate information that is read from just one replica.
 
-* _**Exploiting optimism with a correct view change protocol.**_ SBFT allows for a faster agreement path in optimistic executions: where all replicas are non-faulty and synchronous. And one allows the fast track to tolerate up to a small number c (parameter) of crashed or straggler nodes out of n=3f+2c+1 replicas.
+* _**Exploiting optimism with a correct view change protocol.**_ SBFT allows for a faster agreement path in optimistic executions: where all replicas are non-faulty and synchronous. And one allows the fast track to tolerate up to a small number c (parameter) of crashed or straggler nodes out of N=3f+2c+1 replicas.
 
 * _**SBFT takes advantage of modern cryptographic advances.**_ SBFT uses Boneh–Lynn–Shacham (BLS) signatures with security that is comparable to 2048-bit RSA signatures but are just 33 bytes long.
 
