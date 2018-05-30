@@ -14,6 +14,8 @@ In such a system, (2f+1) nodes at minimum must accept the new block in a busines
 
 ### Features
 
+### Evaluating SBFT’s scalability
+
 SBFT can execute a workload of real-world EVM contracts at a rate of over 70 transactions per second while being replicated by over 200 replicas and able to withstand up to f=64 malicious replicas. In a experiment, SBFT can execute real-world EVM transactions at over 50 transactions per second while being replicated by over 100 replicas and able to withstand up to f=32 malicious replicas. When it was running on a single region, an SBFT deployment that can withstand f = 64 failures and uses about 200 replicas completes these 1 Million transactions in 20 minutes, or about 833 transactions per second.
 
 ### Methods
