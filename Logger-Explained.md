@@ -2,24 +2,19 @@
 
 Our logger monitors and saves data about current arbitrage opportunities on several exchanges.
 
-We currently monitor the following pairs:
-* bch_btc
-* bch_usd
-* dash_btc
-* eth_btc
-* btc_usd
-* xrp_btc
-* dash_usd
-* eth_usd
-* xrp_usd
+Use GET request 'https://logger-mongo.azurewebsites.net/get_pairs' to get alphabetically sorted list of currently monitored pairs. Here's an example of response to this request:
+```javascript
+["bch_btc", "bch_usd", "dash_btc", "eth_btc", "btc_usd", "xrp_btc", "dash_usd", "eth_usd", "xrp_usd"]
+```
 
-Our API processes GET requests with two parameters:
+Our API supports two GET requests:
+1. with two parameters:
 * pair
 * top (how many latest orders to return)
 
 *pair* is a mandatory parameter and it must be equal to one of the pairs mentioned above.
 
-*top* is optional parameter and it must be an integer between 0 and 100. If this parameter is omitted then one latest entry will be returned. If *top* is 0 or is greater than the total number of entries in the database then all entries will be returned. You should better not use 0 unless you're 100% sure what you do.
+*top* is optional parameter and it must be an integer between 0 (excluding) and 100 (including). If this parameter is omitted then one latest entry will be returned. If *top* is greater than the total number of entries in the database then all entries will be returned.
 
 The base url is https://logger-mongo.azurewebsites.net/
 
@@ -34,7 +29,8 @@ Request returns an array of *top* last entries in order of decreasing timestamps
 |https://logger-mongo.azurewebsites.net/?pair=btc_usd&top=10|Ten last entries will be returned|200|
 |https://logger-mongo.azurewebsites.net/|{"error": "Mandatory parameter 'pair' is absent"}|400|
 |https://logger-mongo.azurewebsites.net/?pair=btc_usd&top=1o|{"error": "Parameter 'top' must be non-negative integer"}|400|
-|https://logger-mongo.azurewebsites.net/?pair=btc_usd&top=120|{"error": "Parameter 'top' must be between 0 and 100"}|400|
+|https://logger-mongo.azurewebsites.net/?pair=btc_usd&top=0|{"error": "Parameter 'top' must satisfy inequality 0 < 'top' <= 100"}|400|
+|https://logger-mongo.azurewebsites.net/?pair=btc_usd&top=120|{"error": "Parameter 'top' must satisfy inequality 0 < 'top' <= 100"}|400|
 |https://logger-mongo.azurewebsites.net/?pair=btc_u|{"error": "Not supported currency pair"}|400|
 
 If the request is correct but the server wasn't able to fetch data from database then response
