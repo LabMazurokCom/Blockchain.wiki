@@ -12,6 +12,10 @@ In such a system, (2f+1) nodes at minimum must accept the new block in a busines
 
 **Cons:** Tendency to centralization. One validator proposes the next block.
 
+### System Model
+
+We assume _a standard asynchronous_ BFT system model where an adversary can control up to f Byzantine nodes and can delay any message in the network by any finite amount. We say that the system is in _the synchronous mode_, when the adversary can control up to f Byzantine nodes, but messages between any two non-faulty nodes have a bounded delay. Finally we say that the system is in _the common mode_, when the adversary can control up to c ≤ f nodes that can only crash or act slow, and messages between any two non-faulty nodes have a bounded delay.
+
 ### Features
 
 ### Evaluating SBFT’s scalability
