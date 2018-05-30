@@ -6,6 +6,7 @@ Research:
 * [Facebook Prophet](https://github.com/LabMazurokCom/Blockchain/wiki/FB-Prophet)
 * [Exchange rate forecasting](https://github.com/LabMazurokCom/Blockchain/wiki/Exchange-rate-forecasting)
 * [Static model of cryptocurrency arbitrage](https://github.com/LabMazurokCom/Blockchain/wiki/Static-model-of-cryptocurrency-arbitrage)
+* [SBFT: a Scalable Decentralized Trust Infrastructure for Blockchains](https://github.com/LabMazurokCom/Blockchain/wiki/SBFT)
 
 Development:
 
