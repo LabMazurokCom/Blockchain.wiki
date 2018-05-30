@@ -14,12 +14,11 @@ In such a system, (2f+1) nodes at minimum must accept the new block in a busines
 
 ### Features
 
-SBFT can execute a workload of real-world EVM contracts at a rate of over 70 transactions per second while being replicated by over 200 replicas and able to withstand up to f=64 malicious replicas. In a experiment, SBFT can execute real-world EVM transactions at over 50 transactions per second while being replicated by over 100 replicas and able to withstand up to f=32 malicious replicas.
+SBFT can execute a workload of real-world EVM contracts at a rate of over 70 transactions per second while being replicated by over 200 replicas and able to withstand up to f=64 malicious replicas. In a experiment, SBFT can execute real-world EVM transactions at over 50 transactions per second while being replicated by over 100 replicas and able to withstand up to f=32 malicious replicas. When it was running on a single region, an SBFT deployment that can withstand f = 64 failures and uses about 200 replicas completes these 1 Million transactions in 20 minutes, or about 833 transactions per second.
 
 ### Methods
 
-* _**Using a collector to reduce all-to-all communication.**_ Instead of sending to everyone, each replica sends to the collector and the collector broadcasts to everyone. SBFT also uses a round-robin revolving collector to reduce the load
-and also uses (k+1) collectors (instead of one) to improve fault tolerance and handle c slow or faulty collectors.
+* _**Using a collector to reduce all-to-all communication.**_ Instead of sending to everyone, each replica sends to the collector and the collector broadcasts to everyone. SBFT also uses a round-robin revolving collector to reduce the load and also uses (k+1) collectors (instead of one) to improve fault tolerance and handle c slow or faulty collectors.
 
 * _**Using threshold signatures to reduce client communication from O(n) to O(1).**_ SBFT reduces the per-client linear cost to just one message cost by adding a phase that uses a single collector to aggregate the threshold signatures and send each client a single message carrying one signature. Just like public blockchains (Bitcoin and Ethereum) SBFT uses a Merkle tree to efficiently authenticate information that is read from just one replica.
 
