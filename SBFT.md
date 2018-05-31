@@ -45,6 +45,8 @@ SBFT can execute a workload of real-world EVM contracts at a rate of over 70 tra
 
 ### References
 
+[Byzantine Fault Tolerance in a Distributed System](http://sce.uhcl.edu/goodwin/Ceng5334/downLoads/byzantine.pdf)
+
 [SBFT: a Scalable Decentralized Trust Infrastructure for Blockchains](https://arxiv.org/pdf/1804.01626.pdf)
 
 [Chain: Simplified Byzantine Fault Tolerance (SBFT)](http://sammantics.com/blog/2016/7/27/chain-1)
