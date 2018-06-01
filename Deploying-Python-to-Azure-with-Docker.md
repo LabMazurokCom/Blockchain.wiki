@@ -103,7 +103,7 @@ docker login
 
 Push the image to Docker Hub:
 ```
-docker push DOCKER_USERNAME/APP_NAME
+docker push DOCKER_USERNAME/APP_NAME:TAG
 ```
 
 For example if the available images are
@@ -121,7 +121,7 @@ and you want to publish __*logger*__ app and your username is johndoe then you s
 ```
 docker tag ea093dd6f92c johndoe/logger
 docker login
-docker push johndoe/logger
+docker push johndoe/logger:latest
 ```
 
 ***
