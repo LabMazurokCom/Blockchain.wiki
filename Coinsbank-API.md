@@ -4,7 +4,9 @@ Website: https://coinsbank.com/
 
 Documentation: not find
 
-Link with order book description: https://github.com/drpout/boilr/issues/191
+Order book description: https://github.com/drpout/boilr/issues/191
+
+PHP API: https://github.com/coinsbank/coinsbank-php-sdk
 
 ### Order book
 
