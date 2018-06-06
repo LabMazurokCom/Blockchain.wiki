@@ -328,7 +328,6 @@ Response:
 
 ```javascript
 {
-    {
   "asks": [
     [
       7622.1028,
