@@ -2,7 +2,7 @@
 
 Website: https://coinsbank.com/
 
-Documentation: not find
+Documentation: not found
 
 Order book description: https://github.com/drpout/boilr/issues/191
 
@@ -55,3 +55,7 @@ Result
 ]
 ```
 Response limit was 108, probably it could be various
+
+### Deposits and Withdrawals
+
+Link: https://coinsbank.com/fees
