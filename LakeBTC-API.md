@@ -6,7 +6,7 @@ Documentation: https://www.lakebtc.com/s/api_v2
 
 ### Order book
 
-url: https://www.LakeBTC.com/api_v2/bcorderbook?symbol=btcusd
+url: https://api.lakebtc.com/api_v2/bcorderbook?symbol=btcusd
 
 Result:
 
