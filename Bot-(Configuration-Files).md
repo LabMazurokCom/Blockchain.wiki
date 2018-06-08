@@ -234,5 +234,5 @@
             ]
         },
         "url": "https://api.kraken.com/0/public/Depth?pair={}&count={}"
-    },
+    }
 ```
