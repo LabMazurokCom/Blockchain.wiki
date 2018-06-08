@@ -17,3 +17,7 @@ We currently have logger app running on Microsoft Azure cloud service. It invest
 R&D issues are described here:
 
 [R&D](https://github.com/LabMazurokCom/Blockchain/wiki/R&D)
+
+Arbitrage Bot Architecture is described here:
+
+[Bot](https://github.com/LabMazurokCom/Blockchain/wiki/Bot)
