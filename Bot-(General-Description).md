@@ -10,7 +10,7 @@ Bot monitors the arbitrage opportunities for given list of pairs among given exc
     * some exchange can not respond during the first initialization but work fine later, reinitialization allows this exchange to be monitored even if it was not possible when the program started
 
     Main loop:
-    * perform reinitialization once in 100 iterations
+    * performs reinitialization once in 100 iterations
     * gets current balances for all exchanges
     * computes total balance for each monitored currency (as sum of balances among all exchanges)
     * gets order books for each monitored pair
