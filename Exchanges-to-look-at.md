@@ -1,15 +1,17 @@
-Here's full list of exchanges mentioned by Maxim:
+Here's full list of exchanges mentioned by Maxim or discussed with him:
 * Binance (+)
 * Bitfinex (+)
 * Bitflyer 
 * BitMEX (options!)
 * Bitstamp (+)
 * Bittrex (+)
+* CEX (+)
 * Coinbase (not an exchange)
+* EXMO (+)
 * GDAX (+)
-* Kraken (+)
-* HitBTC 
 * Gemini
+* HitBTC
+* Kraken (+)
 * KuCoin (+)
 
 Here are exchanges that we consider to add later. All of them are medium size exchanges trading BTC/USD pair. Daily trade volume for this pair in millions of dollars is given in parenthesis. These numbers were taken from coinmarketcap.com on as on 28 May 2018.
