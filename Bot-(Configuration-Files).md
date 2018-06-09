@@ -1,20 +1,27 @@
 # Description
 ### bot_config.json
 It is the main configuration file. It specifies bot parameters:
-    * limit (how many top orders to take from each exchange's order books)
-    * config_file (technical details of interaction with exchnges' API)
-    * exchs_credentials (API keys required to perform trading actions on exchanges)
-    * pairs (list of currency pairs to be monitored)
+* limit (how many top orders to take from each exchange's order books)
+* config_file (technical details of interaction with exchnges' API)
+* exchs_credentials (API keys required to perform trading actions on exchanges)
+* pairs (list of currency pairs to be monitored)
 
 ### config_file
-Currently orders_config.json. It is a configuration file with technical details of interaction with exchnges' API:
+Currently orders_config.json. It is a configuration file with technical details of interaction with exchanges' API. Struct of file:
+* **exchange** - outer key. 
+For every exchange there are following fields:
+* **converter** - converter for pairs from our signature ('basecur_quotecur') to exchange's signature (e.g. 'BASECUR/QUOTECUR'). It contains all tradable pairs on current exchange.
+* **currency_converter** - converter for currencies from our signature ('currency') to exchange's signature (e.g. 'CURRENCY'). It contains all available currencies on current exchange.
+* **path** - path to asks and bids in order book. Contains the full path from JSON response to get order book. 
+* **fields** - path from **path** to **price** of order and **volume** of order. Can contain indices of array or names of fields.
+* **url** - pattern for url path to get order book. The first {} is for currency_pair and the second {} is for limit.  
 
 ### exchs_credentials
 Currently exchs_credentials.json. It is a configuration file with API keys required to perform trading actions on exchanges. For each EXCHANGE (currently cex, exmo, kraken and cryptopia are mentioned here) this file has the following fields:
-    * EXCHANGE_endpoint: API endpoint URL
-    * EXCHANGE_api_key: public API key
-    * EXCHANGE_api_secret: secret API key
-    * (CEX only) cex_id: user id
+* EXCHANGE_endpoint: API endpoint URL
+* EXCHANGE_api_key: public API key
+* EXCHANGE_api_secret: secret API key
+* (CEX only) cex_id: user id
 
 
 # Examples
