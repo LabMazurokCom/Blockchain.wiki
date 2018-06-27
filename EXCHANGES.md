@@ -18,4 +18,4 @@ Each currently monitored exchange has its own page with description of API metho
 
 Here's [the list of exchanges](https://github.com/LabMazurokCom/Blockchain/wiki/Exchanges-to-look-at) that we ever considered and which we consider now.
 
-Information about trading fees currently used in bot is available [here](https://github.com/LabMazurokCom/Blockchain/wiki/Trading-Fees). It's not full but we're currently working on this issue.
+Information about trading fees currently used in bot is available [here](https://github.com/LabMazurokCom/Blockchain/wiki/Trading-Fees).
