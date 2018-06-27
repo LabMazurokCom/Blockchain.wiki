@@ -5,6 +5,8 @@ Documentation: https://kucoinapidocs.docs.apiary.io/
 
 Limits: UNKNOWN.
 
+Fee used in bot: 0.1%
+
 
 ### Order book
 
