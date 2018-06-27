@@ -4,7 +4,7 @@ Website: https://www.livecoin.net
 
 Documentation: https://www.livecoin.net/api/public
 
-Fee used in bot: 0.18% (maker and taker for volumes less than 100K per 30 days)
+Fee used in bot: 0.18% (maker and taker for monthly volume less than 100K USD)
 
 ### Order book
 
