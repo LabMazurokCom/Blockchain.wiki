@@ -5,6 +5,8 @@ Documentation: https://www.bitstamp.net/api/
 
 Limits: 600 requests per 10 minutes.
 
+Fee used in bot: 0.25% (taker fee for volumes less than 20K per 30 days).
+
 
 ### Order book
 https://www.bitstamp.net/api/v2/order_book/btcusd/
