@@ -6,6 +6,8 @@ Documentation: https://poloniex.com/support/api/
 
 Limits: 6 req/sec
 
+Fee: 0.2% (taker fee for volumes less that 500K per 30 days)
+
 ### List of symbols
 
 Can be taken from Ticker
