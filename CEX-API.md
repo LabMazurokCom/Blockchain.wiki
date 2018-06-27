@@ -6,7 +6,7 @@ Documentation: https://cex.io/rest-api
 
 Limits: UNKNOWN.
 
-Fee used in bot: 0.25% (taker for volume less than 5 BTC per 30 days).
+Fee used in bot: 0.25% (taker for monthly volume less than 5 BTC).
 
 
 ### Order book
