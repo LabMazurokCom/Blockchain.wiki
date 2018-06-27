@@ -5,6 +5,8 @@ Documentation: https://docs.gdax.com/
 
 Limits: UNKNOWN.
 
+Fee used in bot: 0.3% (taker fee for monthly volume less than 10M).
+
 
 ### Order book
 
