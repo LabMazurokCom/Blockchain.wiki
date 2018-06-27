@@ -4,6 +4,8 @@ Website: https://www.lakebtc.com
 
 Documentation: https://www.lakebtc.com/s/api_v2
 
+Fee used in bot: 0.2% (taker fee)
+
 ### Order book
 
 url: https://api.lakebtc.com/api_v2/bcorderbook?symbol=btcusd
