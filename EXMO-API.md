@@ -5,6 +5,8 @@ Documentation: https://exmo.com/en/api
 
 Limits: UNKNOWN.
 
+Fee used in bot: 0.2% (maker and taker).
+
 
 ### Order book
 
