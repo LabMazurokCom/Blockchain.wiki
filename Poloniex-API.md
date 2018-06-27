@@ -6,7 +6,7 @@ Documentation: https://poloniex.com/support/api/
 
 Limits: 6 req/sec
 
-Fee used in bot: 0.2% (taker fee for volumes less that 500K per 30 days)
+Fee used in bot: 0.2% (taker fee for monthly volume less that 500K USD)
 
 ### List of symbols
 
