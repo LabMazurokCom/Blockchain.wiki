@@ -8,7 +8,7 @@ Private API documentation: https://www.cryptopia.co.nz/Forum/Thread/256
 
 Rate limits: 1000 req/minute, 1000000 req/day for private API
 
-Fee used in bot: 0.2%
+Fee used in bot: 0.2% (maker and taker, found here: https://www.cryptopia.co.nz/api/GetTradePairs)
 
 ### Order book
 
