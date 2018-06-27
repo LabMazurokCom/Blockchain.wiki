@@ -7,6 +7,8 @@ Documentation: https://github.com/binance-exchange/binance-official-api-docs/blo
 
 Limits: 1200 requests per minute.
 
+Fee: 0.1% (maker and taker).
+
 
 ### Order book
 https://api.binance.com/api/v1/depth?symbol=BTCUSDT&limit=50
