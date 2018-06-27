@@ -6,6 +6,8 @@ Documentation: https://bitfinex.readme.io/v1/reference
 
 Limits: UNKNOWN
 
+Fee used in bot: 0.2% (taker fee for volumes less than 500K per 30 days)
+
 ### List of symbols
 
 https://api.bitfinex.com/v1/symbols
