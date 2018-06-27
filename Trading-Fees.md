@@ -1,6 +1,6 @@
-[X] Binance: 0.1% (maker and taker)
-[X] Bitfinex: 0.2% (taker for monthly volume less than 500K USD)
-[X] Bitstamp:
+Binance: 0.1% (maker and taker)
+Bitfinex: 0.2% (taker for monthly volume less than 500K USD)
+Bitstamp:
       - 0.25% (taker fee for monthly volume less than 20K USD)
       - 0.24% (20K - 100K)
 Bittrex: 0.25% (maker and taker)
