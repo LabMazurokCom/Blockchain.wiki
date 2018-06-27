@@ -8,6 +8,9 @@ Order book description: https://github.com/drpout/boilr/issues/191
 
 PHP API: https://github.com/coinsbank/coinsbank-php-sdk
 
+Fee used in bot: 0.5% (maker and taker). Currency to take the fee from can be selected in Trading interface
+
+
 ### Order book
 
 https://coinsbank.com/api/bitcoincharts/orderbook/BTCUSD
