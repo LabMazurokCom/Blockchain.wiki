@@ -7,7 +7,7 @@ Documentation: https://github.com/binance-exchange/binance-official-api-docs/blo
 
 Limits: 1200 requests per minute.
 
-Fee: 0.1% (maker and taker).
+Fee used in bot: 0.1% (maker and taker).
 
 
 ### Order book
