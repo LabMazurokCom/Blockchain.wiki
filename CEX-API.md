@@ -6,6 +6,8 @@ Documentation: https://cex.io/rest-api
 
 Limits: UNKNOWN.
 
+Fee used in bot: 0.25% (taker for volume less than 5 BTC per 30 days).
+
 
 ### Order book
 https://cex.io/api/order_book/BTC/USD/?depth=50
@@ -223,4 +225,3 @@ application/json, market order
 ### Cancel order
 
 https://cex.io/api/cancel_order/
-
