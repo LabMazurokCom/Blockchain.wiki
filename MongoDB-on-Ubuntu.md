@@ -10,5 +10,23 @@ To stop connection print ```exit```.
 ### Installing MongoDB Community Edition
 Follow the instructions [here](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/#install-mongodb-community-edition).
 
-### Creating admin
+### Creating user with admin privilege
+Staart mongod process by running
+```sudo service mongod start```
+
+Then run the following commands:
+```
+mongo
+use admin
+db.createUser({
+    user: "USER_NAME",
+    pwd: "USER_PASSWORD",
+    roles: ["userAdminAnyDatabase", "dbAdminAnyDatabase", "readWriteAnyDatabase"]
+})
+```
+
+### Configuring Mongo
+
+Configuration file lives here: ```/etc/mongod.conf```
+
 
