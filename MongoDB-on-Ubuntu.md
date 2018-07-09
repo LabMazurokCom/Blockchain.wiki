@@ -65,27 +65,9 @@ By default Mongo uses port 27017 and forbids remote access. To allow remote acce
 ```
 # network interfaces
 net:
-  port: 27017  <--- change the port if you want (you can also specify the port when running mongod process)
+  port: 27017  
   bindIp: 127.0.0.1  <--- comment this line by adding # at the beginning
 ```
-
-It's a good practice to add obligatory authorization when you allow remote connections. To do this find 
-
-```
-#security
-```
-
-line in configuration file and change it to look like this (note that # should be removed):
-
-```
-security:
-  authorization: 'enabled'
-```
-
-Check that the required port is open for external world by running
-```nmap 178.128.186.1```
-
-If ```nmap``` is not installed then install it with ```apt install nmap```.
 
 
 
@@ -104,9 +86,9 @@ You can specify other paths for log file and data storage inside configuration f
 
 You can make ```mongod``` running in background and requiring authentication with the following command:
 
-```mongod --fork --logpath PATH_TO_LOG_FILE --auth```
+```mongod --fork --logpath PATH_TO_LOG_FILE --auth --port PORT```
 
-This command requires ```--logpath``` to be specified. As mentioned above, the default path is ```/var/log/mongodb/mongod.log``` so the command will look like
+This command requires ```--logpath``` to be specified. As mentioned above, the default path is ```/var/log/mongodb/mongod.log``` and default port (--port is not required) so the command may look like
 
 ```mongod --fork --logpath /var/log/mongodb/mongod.log --auth```
 
@@ -116,6 +98,12 @@ See [detailed documentation on ```mongod```](https://docs.mongodb.com/manual/ref
 If you have accidentally run ```mongod``` with wrong arguments you can stop it:
 * find the process id (second column) by running ```ps -ef | grep mongod``` or ```ps aux | grep mongod```
 * kill the process: ```kill PID```
+
+
+Check that the required port is open for external world by running
+```nmap 178.128.186.1```
+
+If ```nmap``` is not installed then install it with ```apt install nmap```.
 
 
 
