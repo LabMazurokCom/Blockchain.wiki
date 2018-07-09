@@ -47,8 +47,18 @@ By default
 * configuration file lives here: ```/etc/mongod.conf``` (you can change this file with the command ```nano /etc/mongod.conf```)
 * log file lives here: ```/var/log/mongodb/mongod.log``` (you can read this file with the command ```cat /var/log/mongodb/mongod.log```)
 * Mongo tries to save data here: ```/data/db``` (you can create this directory with the command ```mkdir data``` followed by ```mkdir data/db```)
+* Mongo waits for connections on port 27017
 
-You may need to append commands with ```sudo```. You can specify other paths for configuration file, log file and data storage. These paths are passed as options to ```mongod``` command. You can find detailed documentation on ```mongod``` [here](https://docs.mongodb.com/manual/reference/program/mongod/).
+You may need to append commands with ```sudo```. You may also need to grant access to the listed above directories to current user.
+
+You can specify other path for configuration file with and other port number with ```--config``` and ```--port``` options of ```mongod``` command.
+
+You can specify other paths for log file and data storage inside configuration file with ```systemLog``` and ```storage``` options. See [documentation on configuration file options](https://docs.mongodb.com/manual/reference/configuration-options/)
+
+
+See [detailed documentation on ```mongod```](https://docs.mongodb.com/manual/reference/program/mongod/).
+
+
 
 
 
