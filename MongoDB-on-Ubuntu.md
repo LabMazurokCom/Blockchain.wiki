@@ -66,7 +66,7 @@ By default Mongo uses port 27017 and forbids remote access. To allow remote acce
 # network interfaces
 net:
   port: 27017  
-  bindIp: 127.0.0.1  <--- comment this line by adding # at the beginning
+  bindIp: 127.0.0.1  <--- change ip to 0.0.0.0
 ```
 
 
