@@ -7,8 +7,12 @@ You will then be asked to print USER_NAME's password.
 
 To stop connection print ```exit```.
 
+
+
 ### Installing MongoDB Community Edition
 Follow the instructions [here](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/#install-mongodb-community-edition).
+
+
 
 ### Creating user with admin privilege
 Staart mongod process by running
@@ -75,6 +79,10 @@ See [detailed documentation on ```mongod```](https://docs.mongodb.com/manual/ref
 If you have accidentally run ```mongod``` with wrong arguments you can stop it:
 * find the process id (second column) by running ```ps -ef | grep mongod``` or ```ps aux | grep mongod```
 * kill the process: ```kill PID```
+
+
+
+### Connecting to Mongo with Python
 
 
 
