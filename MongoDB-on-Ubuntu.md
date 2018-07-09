@@ -43,7 +43,12 @@ Error: Authentication failed.
 ```
 
 ### Configuring Mongo
+By default
+* configuration file lives here: ```/etc/mongod.conf``` (you can change this file with the command ```nano /etc/mongod.conf```)
+* log file lives here: ```/var/log/mongodb/mongod.log``` (you can read this file with the command ```cat /var/log/mongodb/mongod.log```)
+* Mongo tries to save data here: ```/data/db``` (you can create this directory with the command ```mkdir data``` followed by ```mkdir data/db```)
 
-Configuration file lives here: ```/etc/mongod.conf```
+You may need to append commands with ```sudo```. You can specify other paths for configuration file, log file and data storage. These paths are passed as options to ```mongod``` command. You can find detailed documentation on ```mongod``` [here](https://docs.mongodb.com/manual/reference/program/mongod/).
+
 
 
