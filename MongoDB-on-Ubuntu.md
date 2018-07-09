@@ -68,10 +68,9 @@ By default
 
 You may need to append commands with ```sudo```. You may also need to grant access to the listed above directories to current user.
 
-You can specify other path for configuration file with and other port number with ```--config``` and ```--port``` arguments of ```mongod``` command.
+You can specify other path for configuration file with and other port number with ```--config``` and ```--port``` arguments of ```mongod``` command. List of ports that are already in use can be found by running this command: ```netstat -antp```. You'll have to specify new port when running ```mongo``` command to enter Mongo Shell. It will look like ```mongo --port PORT```.
 
 You can specify other paths for log file and data storage inside configuration file with ```systemLog``` and ```storage``` options. See [documentation on configuration file options](https://docs.mongodb.com/manual/reference/configuration-options/)
-
 
 You can make ```mongod``` running in background and requiring authentication with the following command:
 
