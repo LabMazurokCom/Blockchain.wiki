@@ -51,6 +51,14 @@ Error: Authentication failed.
 0
 ```
 
+You cal list all users of any database by running
+
+```
+use DB_NAME
+db.getUsers()
+```
+
+
 ### Starting the server
 By default
 * configuration file lives here: ```/etc/mongod.conf``` (you can change this file with the command ```nano /etc/mongod.conf```)
@@ -82,7 +90,39 @@ If you have accidentally run ```mongod``` with wrong arguments you can stop it:
 
 
 
+### Creating test database
+```
+use test
+db.test_col.insertMany([{'a': 1}, {'b': 2}, {'c': 3}])
+db.test_col.find()
+```
+
+You should see something like this (your ObjectIds will be different):
+```javascript
+{ "_id" : ObjectId("5b4366c780aef6886b682a4d"), "a" : 1 }
+{ "_id" : ObjectId("5b4366c780aef6886b682a4e"), "b" : 2 }
+{ "_id" : ObjectId("5b4366c780aef6886b682a4f"), "c" : 3 }
+```
+
+
 ### Connecting with Python
+You will need ```pymongo``` package.
+
+```python
+import pymongo
+auth_string = "mongodb://USER_NAME:USER_PASSWORD@HOST:PORT/DB_NAME"
+client = pymongo.MongoClient(auth_string)
+print(client.list_database_names())
+db = client['test']
+col = db['test_col']
+for doc in col.find():
+    print(doc)
+```
+
+PORT is not required. If default port 27017 is used then connection string might look like this:
+```
+"mongodb://USER_NAME:USER_PASSWORD@HOST/DB_NAME"
+```
 
 
 
