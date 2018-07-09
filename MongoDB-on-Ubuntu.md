@@ -56,12 +56,25 @@ By default
 
 You may need to append commands with ```sudo```. You may also need to grant access to the listed above directories to current user.
 
-You can specify other path for configuration file with and other port number with ```--config``` and ```--port``` options of ```mongod``` command.
+You can specify other path for configuration file with and other port number with ```--config``` and ```--port``` arguments of ```mongod``` command.
 
 You can specify other paths for log file and data storage inside configuration file with ```systemLog``` and ```storage``` options. See [documentation on configuration file options](https://docs.mongodb.com/manual/reference/configuration-options/)
 
 
+You can make ```mongod``` running in background and requiring authentication with the following command:
+
+```mongod --fork --logpath PATH_TO_LOG_FILE --auth```
+
+This command requires ```--logpath``` to be specified. As mentioned above, the default path is ```/var/log/mongodb/mongod.log``` so the command will look like
+
+```mongod --fork --logpath /var/log/mongodb/mongod.log --auth```
+
 See [detailed documentation on ```mongod```](https://docs.mongodb.com/manual/reference/program/mongod/).
+
+
+If you have accidentally run ```mongod``` with wrong arguments you can stop it:
+* find the process id (second column) by running ```ps -ef | grep mongod``` or ```ps aux | grep mongod```
+* kill the process: ```kill PID```
 
 
 
