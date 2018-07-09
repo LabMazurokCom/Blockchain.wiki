@@ -14,6 +14,11 @@ Follow the instructions [here](https://docs.mongodb.com/manual/tutorial/install-
 Staart mongod process by running
 ```sudo service mongod start```
 
+You can stop the process with the command
+```sudo service mongod stop```
+
+You can check the process status reading the log file which (located by default here: /var/log/mongodb/mongod.log).
+
 Then run the following commands:
 ```
 mongo
