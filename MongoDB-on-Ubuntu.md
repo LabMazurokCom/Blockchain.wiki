@@ -88,7 +88,7 @@ You can specify other paths for log file and data storage inside configuration f
 
 You can make ```mongod``` running in background and requiring authentication with the following command:
 
-```mongod --fork --logpath PATH_TO_LOG_FILE --auth --port PORT```
+```mongod --fork --logpath PATH_TO_LOG_FILE --auth --port PORT --bind_ip 0.0.0.0```
 
 This command requires ```--logpath``` to be specified. As mentioned above, the default path is ```/var/log/mongodb/mongod.log``` and default port (--port is not required) so the command may look like
 
@@ -142,6 +142,7 @@ PORT is not required. If default port 27017 is used then connection string might
 ```
 "mongodb://USER_NAME:USER_PASSWORD@HOST/DB_NAME"
 ```
+
 
 
 
