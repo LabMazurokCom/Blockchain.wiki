@@ -70,6 +70,8 @@ net:
 ```
 
 
+On DigitalOcean go to Networking->Firewalls, create new firewall with Custom inbound rule for chosen port. Then add the droplet (on which Mongo runs) to this firewall.
+
 
 ### Starting the server
 By default
