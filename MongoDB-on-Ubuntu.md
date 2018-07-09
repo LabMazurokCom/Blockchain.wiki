@@ -51,7 +51,7 @@ Error: Authentication failed.
 0
 ```
 
-### Configuring Mongo
+### Starting the server
 By default
 * configuration file lives here: ```/etc/mongod.conf``` (you can change this file with the command ```nano /etc/mongod.conf```)
 * log file lives here: ```/var/log/mongodb/mongod.log``` (you can read this file with the command ```cat /var/log/mongodb/mongod.log```)
@@ -82,7 +82,7 @@ If you have accidentally run ```mongod``` with wrong arguments you can stop it:
 
 
 
-### Connecting to Mongo with Python
+### Connecting with Python
 
 
 
