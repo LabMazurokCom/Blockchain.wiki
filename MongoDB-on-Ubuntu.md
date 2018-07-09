@@ -138,6 +138,14 @@ for doc in col.find():
     print(doc)
 ```
 
+You should see output similar to this:
+
+```python
+{'_id': ObjectId('5b4366c780aef6886b682a4d'), 'a': 1.0}
+{'_id': ObjectId('5b4366c780aef6886b682a4e'), 'b': 2.0}
+{'_id': ObjectId('5b4366c780aef6886b682a4f'), 'c': 3.0}
+```
+
 PORT is not required. If default port 27017 is used then connection string might look like this:
 ```
 "mongodb://USER_NAME:USER_PASSWORD@HOST/DB_NAME"
