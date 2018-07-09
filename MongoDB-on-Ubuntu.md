@@ -25,6 +25,23 @@ db.createUser({
 })
 ```
 
+You can authenticate to any particular database by running
+```
+use DB_NAME
+db.auth("USER_NAME", "USER_PASSWORD")
+```
+
+If the authentication is successful you'll see the following message:
+```
+1
+```
+
+Otherwise this one:
+```
+Error: Authentication failed.
+0
+```
+
 ### Configuring Mongo
 
 Configuration file lives here: ```/etc/mongod.conf```
