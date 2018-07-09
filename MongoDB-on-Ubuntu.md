@@ -59,6 +59,36 @@ db.getUsers()
 ```
 
 
+### Allowing remote connections
+
+By default Mongo uses port 27017 and forbids remote access. To allow remote access you should change the configuration file (its default location is ```/etc/mongod.conf```):
+```
+# network interfaces
+net:
+  port: 27017  <--- change the port if you want (you can also specify the port when running mongod process)
+  bindIp: 127.0.0.1  <--- comment this line by adding # at the beginning
+```
+
+It's a good practice to add obligatory authorization when you allow remote connections. To do this find 
+
+```
+#security
+```
+
+line in configuration file and change it to look like this (note that # should be removed):
+
+```
+security:
+  authorization: 'enabled'
+```
+
+Check that the required port is open for external world by running
+```nmap 178.128.186.1```
+
+If ```nmap``` is not installed then install it with ```apt install nmap```.
+
+
+
 ### Starting the server
 By default
 * configuration file lives here: ```/etc/mongod.conf``` (you can change this file with the command ```nano /etc/mongod.conf```)
