@@ -14,6 +14,7 @@ Blockchain topics:
 
 Other topics:
 
+* [MongoDB on Ubuntu](https://github.com/LabMazurokCom/Blockchain/wiki/MongoDB-on-Ubuntu)
 * [Working with SSH](https://github.com/LabMazurokCom/Blockchain/wiki/Working-with-SSH)
 * [Adding Plotly to website](https://github.com/LabMazurokCom/Blockchain/wiki/Adding-Plotly-to-website)
 * [Export from Mongo](https://github.com/LabMazurokCom/Blockchain/wiki/Export-from-Mongo)
